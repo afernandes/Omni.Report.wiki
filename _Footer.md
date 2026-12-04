@@ -1,0 +1,1 @@
+[Início da wiki](Home) · [Repositório](https://github.com/afernandes/Omni.Report) · [Releases](https://github.com/afernandes/Omni.Report/releases) · [Issues](https://github.com/afernandes/Omni.Report/issues) · [Licença MIT](https://github.com/afernandes/Omni.Report/blob/main/LICENSE)

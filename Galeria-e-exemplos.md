@@ -1,0 +1,32 @@
+## Casos para explorar
+
+| Caso | O que observar |
+| --- | --- |
+| 01 · Vendas por cliente | Bandas de grupo, valores formatados e totalização |
+| 04 · Cupom NFC-e | Papel térmico de 80 mm, conteúdo visual e saída ESC/POS. É uma amostra de layout |
+| 06–09 · Fontes externas | JSON, XML, serviço web e sistema de arquivos |
+| 11 · ADO.NET SQLite | Relatório alimentado por consulta a um banco |
+| 12 · Dashboard | Gráficos e medidores KPI |
+| 13 · Tabela de produtos | Tablix com colunas e campos |
+| 14 · Mapa de filiais | Camadas vetoriais e marcadores |
+| 20 · Sales matrix | Medidas lado a lado, agrupamento de colunas e subtotais |
+| 21 · Order schedule | Linhas de modelo, mesclagem e continuação entre páginas |
+| 22 · Dispatch register | Viewer com 100 páginas preparadas e dez seções |
+
+[Rode as amostras](Primeiros-passos) para gerar os arquivos localmente. Na aplicação Blazor, abra `/designer` para editar e `/samples-repx` para ver definições prontas. O caso 22 está na rota `/report/dispatch-register`.
+
+## Imagens de saídas reais
+
+| Dashboard | Tablix |
+| --- | --- |
+| ![Gráficos e indicadores de dashboard](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/sample-dashboard.png) | ![Tabela bandada com cabeçalhos e dados](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/sample-tablix.png) |
+| ![Mapa vetorial de filiais](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/sample-map.png) | ![Cupom NFC-e em formato térmico de exemplo](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/sample-nfce.png) |
+
+## Outros projetos de amostra
+
+- `Reporting.Samples.DatabaseReport` para integração SQL e paginação.
+- `Reporting.Samples.RdlImport` para testar uma definição de SSRS.
+- `Reporting.Samples.WindowsPrinting` para uso do spooler em Windows.
+- `Reporting.Samples.MauiHybrid` para integração em uma aplicação híbrida.
+
+[Código das amostras](https://github.com/afernandes/Omni.Report/tree/main/samples) · [Arquivos de demonstração versionados](https://github.com/afernandes/Omni.Report/tree/main/out-novos)

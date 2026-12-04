@@ -1,0 +1,24 @@
+## Criar e salvar um relatório
+
+Abra `/designer` na aplicação de amostra. Configure o papel, adicione itens pela caixa de ferramentas e ajuste propriedades no painel lateral. Configure as fontes e os campos antes de usar expressões. Use o preview para conferir o efeito de agrupamentos, mesclagens e quebras de página e salve a definição em REPX.
+
+![Designer do OmniReport com canvas e painel de propriedades](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/designer-light.png)
+
+## Integrar em um aplicativo Blazor
+
+1. Referencie `AndersonN.Omni.Report.Designer.Blazor` e habilite a interatividade no aplicativo.
+2. Inclua em `App.razor` as folhas `tokens.css`, `base.css`, `layout.css`, `components.css` e `overlays.css`, nessa ordem. Estão sob `_content/Reporting.Designer.Blazor/css/`. Ao fim do corpo, inclua os scripts `designer.js` e `monaco-host.js` conforme a amostra.
+3. Use `MapStaticAssets()` no host Blazor Web App e reproduza os registros necessários da amostra. Registre apenas os exportadores que o aplicativo oferece.
+4. Renderize o componente em uma página interativa e trate `OnSaved` no code-behind. O callback recebe `byte[]` com a definição. Aplique as permissões e a política de armazenamento do seu aplicativo.
+
+```razor
+@page "/designer"
+@rendermode InteractiveServer
+@using Reporting.Designer.Blazor
+
+<ReportDesigner OnSaved="@SalvarRelatorioAsync" />
+```
+
+Para abrir dados SQL ao vivo, adicione o pacote `Designer.Blazor.DataConnect` e registre `AddOmniReportDesignerDataConnect()`. A conexão, suas credenciais e a autorização de uso pertencem ao host.
+
+[Integração completa da amostra](https://github.com/afernandes/Omni.Report/tree/main/samples/Reporting.Samples.BlazorServer) · [Assets em App.razor](https://github.com/afernandes/Omni.Report/blob/main/samples/Reporting.Samples.BlazorServer/Components/App.razor) · [Guia do Designer](https://github.com/afernandes/Omni.Report/blob/main/docs/designer.md)

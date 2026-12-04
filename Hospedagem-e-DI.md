@@ -1,0 +1,24 @@
+## ASP.NET Core
+
+O pacote `AndersonN.Omni.Report.Hosting.AspNetCore` oferece `AddReporting` para compor o motor. O registro inclui Skia e os exportadores PDF e XLSX por padrão. O `ReportingBuilder` permite configurar renderização, adicionar DOCX, escolher um driver e registrar fontes.
+
+```csharp
+using Reporting.Hosting;
+
+var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddReporting(opcoes => opcoes.UseDocxOutput());
+var app = builder.Build();
+app.Run();
+```
+
+O host define os próprios endpoints, autenticação, autorização e regras de parâmetros. Para um download, resolva a fonte autorizada, monte um `PaginationRequest`, passe o cancelamento da requisição e retorne o stream ou arquivo com o tipo de conteúdo correto. Para relatórios preparados, mantenha o documento e seu armazenamento disponíveis até terminar a saída.
+
+## Blazor Web App e MAUI Hybrid
+
+- Em Blazor Server, use os serviços Razor e a renderização interativa, com os assets mapeados. A amostra registra Designer, Viewer, exportadores e impressão.
+- Em MAUI Hybrid, adicione os serviços Razor e o `BlazorWebView` no aplicativo e registre os drivers permitidos por plataforma. O driver Windows usa o spooler da máquina em que o processo roda.
+- Em aplicações que usam apenas Viewer ou Designer, registre explicitamente as integrações necessárias. Para opções de navegador e driver, veja [Impressão](Impressao).
+
+Evite guardar no registro compartilhado dados privados de uma requisição ou sessão. Quando a fonte depender de usuário ou locatário, resolva-a em escopo compatível com essa identidade e monte o registro da execução.
+
+[Registro de serviços do host](https://github.com/afernandes/Omni.Report/tree/main/src/Hosting/Reporting.Hosting.AspNetCore) · [Amostra Blazor](https://github.com/afernandes/Omni.Report/blob/main/samples/Reporting.Samples.BlazorServer/Program.cs) · [Amostra MAUI](https://github.com/afernandes/Omni.Report/tree/main/samples/Reporting.Samples.MauiHybrid)
