@@ -1,0 +1,18 @@
+**OmniReport** é um motor de relatórios para .NET 10. Com ele, você pode criar relatórios em C#, desenhá-los no navegador ou controlar o desenho de cada página. O mesmo relatório pode alimentar o visualizador, os exportadores e os drivers de impressão compatíveis.
+
+![Designer visual do OmniReport](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/designer-light.png)
+
+## Por onde começar
+
+| Você quer… | Abra |
+| --- | --- |
+| Gerar um PDF ou rodar as amostras | [Primeiros passos](Primeiros-passos) |
+| Escolher as bibliotecas para o seu aplicativo | [Instalação e pacotes](Instalacao-e-pacotes) |
+| Desenhar um relatório e exibi-lo no Blazor | [Designer visual](Designer-visual) e [ReportViewer](ReportViewer) |
+| Conectar dados, agrupar registros ou criar uma matriz | [Fontes de dados](Fontes-de-dados) e [Tablix e paginação](Tablix-e-paginacao) |
+| Exportar, imprimir ou migrar de SSRS | [Exportação](Exportacao), [Impressão](Impressao) e [Formatos e RDL](Formatos-e-RDL) |
+| Entender a organização do código e contribuir | [Arquitetura](Arquitetura) e [Desenvolvimento e contribuição](Desenvolvimento-e-contribuicao) |
+
+Para navegar pelos casos prontos, abra a [Galeria e exemplos](Galeria-e-exemplos). Se algo falhar no build, na visualização ou na saída, consulte [Diagnóstico e operação](Diagnostico-e-operacao).
+
+[Repositório](https://github.com/afernandes/Omni.Report) · [Releases](https://github.com/afernandes/Omni.Report/releases) · [Licença MIT](https://github.com/afernandes/Omni.Report/blob/main/LICENSE)
