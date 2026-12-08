@@ -63,4 +63,6 @@ Console.WriteLine(Path.GetFullPath("vendas.pdf"));
 
 Execute `dotnet run`. O PDF deve mostrar os dois produtos e os valores formatados em pt-BR. A área útil horizontal é de 170 mm em A4 com margens laterais de 20 mm.
 
+Ao executar esse tutorial com o código do PR #316, acrescente `.DetailDataSet("Vendas")` após `.DataSource("Vendas", vendas)` para imprimir uma linha por produto. [Migração do detalhe e exemplos](Matrizes-consolidadas-e-por-mestre)
+
 [Instalação e pacotes](Instalacao-e-pacotes) · [Autoria de relatórios](Autoria-de-relatorios) · [Galeria e exemplos](Galeria-e-exemplos)

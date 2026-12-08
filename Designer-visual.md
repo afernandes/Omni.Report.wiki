@@ -4,6 +4,8 @@ Abra `/designer` na aplicação de amostra. Configure o papel, adicione itens pe
 
 ![Designer do OmniReport com canvas e painel de propriedades](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/designer-light.png)
 
+No PR #316, o exemplo **23 · Sales by store** permite experimentar **Detail dataset** na banda e **Master relation** no Tablix. [Configurar uma matriz consolidada ou por loja](Matrizes-consolidadas-e-por-mestre)
+
 ## Integrar em um aplicativo Blazor
 
 1. Referencie `AndersonN.Omni.Report.Designer.Blazor` e habilite a interatividade no aplicativo.

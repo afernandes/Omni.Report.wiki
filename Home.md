@@ -10,6 +10,7 @@
 | Escolher as bibliotecas para o seu aplicativo | [Instalação e pacotes](Instalacao-e-pacotes) |
 | Desenhar um relatório e exibi-lo no Blazor | [Designer visual](Designer-visual) e [ReportViewer](ReportViewer) |
 | Conectar dados, agrupar registros ou criar uma matriz | [Fontes de dados](Fontes-de-dados) e [Tablix e paginação](Tablix-e-paginacao) |
+| Configurar uma matriz consolidada ou por loja e conferir as saídas em PDF e XLSX | [Guia prático do PR #316](Matrizes-consolidadas-e-por-mestre) |
 | Exportar, imprimir ou migrar de SSRS | [Exportação](Exportacao), [Impressão](Impressao) e [Formatos e RDL](Formatos-e-RDL) |
 | Entender a organização do código e contribuir | [Arquitetura](Arquitetura) e [Desenvolvimento e contribuição](Desenvolvimento-e-contribuicao) |
 

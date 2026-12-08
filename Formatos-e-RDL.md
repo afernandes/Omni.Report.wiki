@@ -23,6 +23,18 @@ new RepxSerializer().Save(definicao, saida);
 
 Para voltar ao ecossistema SSRS, use `RdlExporter.Save` e leia `RdlExporter.Warnings` após a gravação. No importador, verifique os avisos em `Metadata["ImportWarnings"]`. A matriz de compatibilidade descreve o suporte por elemento, expressão e recurso. Uma importação bem-sucedida ainda exige verificação visual e funcional.
 
+## Migração estrita e escopo da matriz no PR #316
+
+Use `new RdlImporter { StrictMode = true }` para rejeitar uma importação com avisos ou `new RdlExporter { StrictMode = true }` para aplicar a mesma política ao gravar. O Designer expõe a opção `StrictRdlMigration`. A exceção `RdlMigrationException` traz os diagnósticos em `Diagnostics`. Para preservar um arquivo existente em caso de rejeição, use `SaveToFile`. Uma chamada anterior a `File.Create` já trunca o destino.
+
+| Aviso | Efeito na exportação permissiva |
+| --- | --- |
+| `RDL_DETAIL_SCOPE` | A repetição por registro ou grupo do detalhe vinculado se perde. |
+| `RDL_MATRIX_RELATION` | A fonte de vendas permanece, mas a matriz perde o recorte por loja. |
+| `RDL_FOOTER_SCOPE` | A matriz do rodapé passa para o corpo do relatório. |
+
+Os filtros de conjunto são aplicados na ordem declarada. `Equal` compara um valor, `In` aceita vários, `Between` inclui os dois limites e `TopN` inclui os empates na posição de corte. Se a intenção é selecionar os maiores valores de um cliente, filtre o cliente antes de aplicar `TopN`. [Comportamento e diagnósticos na revisão](https://github.com/afernandes/Omni.Report/blob/253ffa0e3e90acd6169b09247761b783194185d5/docs/rdl-import.md) · [Exemplo de RDL consolidado](Matrizes-consolidadas-e-por-mestre)
+
 ## Roteiro de migração
 
 1. Mantenha o RDL original como referência e inventarie dados, parâmetros, fontes, imagens e sub-relatórios.

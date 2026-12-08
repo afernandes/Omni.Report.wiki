@@ -12,6 +12,8 @@
 | 20 · Sales matrix | Medidas lado a lado, agrupamento de colunas e subtotais |
 | 21 · Order schedule | Linhas de modelo, mesclagem e continuação entre páginas |
 | 22 · Dispatch register | Viewer com 100 páginas preparadas e dez seções |
+| 23 · Sales by store (PR #316) | Relação entre lojas e vendas, loja sem registros e total geral no rodapé |
+| 24 · Consolidated sales matrix / Sales matrix by store (PR #316) | Matrizes de 6 e 19 páginas. [Rotas e arquivos de saída](Matrizes-consolidadas-e-por-mestre) |
 
 [Rode as amostras](Primeiros-passos) para gerar os arquivos localmente. Na aplicação Blazor, abra `/designer` para editar e `/samples-repx` para ver definições prontas. O caso 22 está na rota `/report/dispatch-register`.
 

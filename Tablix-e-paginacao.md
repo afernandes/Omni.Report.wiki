@@ -12,6 +12,10 @@ Use `TablixBuilder.Measure` para definir medidas lado a lado em uma matriz. A so
 - **21 · Order schedule** demonstra um pedido que se estende por várias páginas com repetição do cabeçalho.
 - **22 · Dispatch register** demonstra um documento preparado com navegação por seções.
 
+## Uma matriz por relatório ou por loja
+
+Na revisão do PR #316, um detalhe sem fonte produz uma ocorrência. Para repetir o detalhe por loja, associe a banda a `Stores` e escolha a relação da matriz com `Sales`. O guia mostra as duas configurações no Designer e em C#, com arquivos para conferir a paginação nos dois eixos. [Matrizes consolidadas e por mestre](Matrizes-consolidadas-e-por-mestre)
+
 ## Escolha como consumir as páginas
 
 | API | Entrega |
