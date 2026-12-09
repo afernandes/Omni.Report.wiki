@@ -30,3 +30,5 @@ PDF e XLSX usam a seleção materializada. O botão de exportação XLSX depende
 ![Viewer de exemplo com navegação por seções](https://raw.githubusercontent.com/afernandes/Omni.Report/main/docs/evidencias/revisao-reportviewer/review-viewer-desktop.png)
 
 [Componente de amostra e ciclo de vida](https://github.com/afernandes/Omni.Report/blob/main/samples/Reporting.Samples.BlazorServer/Components/Pages/DispatchRegisterPage.razor.cs) · [Opções no código](https://github.com/afernandes/Omni.Report/blob/main/src/Blazor/Reporting.Viewer.Blazor/ReportViewerOptions.cs)
+
+Para exibir os controles em outro idioma ou personalizar uma tradução do aplicativo, consulte [Localização e idiomas](Localizacao).

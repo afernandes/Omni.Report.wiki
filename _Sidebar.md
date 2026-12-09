@@ -19,6 +19,7 @@
 
 - [Designer visual](Designer-visual)
 - [ReportViewer](ReportViewer)
+- [Localização e idiomas](Localizacao)
 - [Hospedagem e DI](Hospedagem-e-DI)
 - [Exportação](Exportacao)
 - [Impressão](Impressao)

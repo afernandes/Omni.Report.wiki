@@ -24,3 +24,5 @@ No PR #316, o exemplo **23 · Sales by store** permite experimentar **Detail dat
 Para abrir dados SQL ao vivo, adicione o pacote `Designer.Blazor.DataConnect` e registre `AddOmniReportDesignerDataConnect()`. A conexão, suas credenciais e a autorização de uso pertencem ao host.
 
 [Integração completa da amostra](https://github.com/afernandes/Omni.Report/tree/main/samples/Reporting.Samples.BlazorServer) · [Assets em App.razor](https://github.com/afernandes/Omni.Report/blob/main/samples/Reporting.Samples.BlazorServer/Components/App.razor) · [Guia do Designer](https://github.com/afernandes/Omni.Report/blob/main/docs/designer.md)
+
+Para exibir os controles em outro idioma ou personalizar uma tradução do aplicativo, consulte [Localização e idiomas](Localizacao).
