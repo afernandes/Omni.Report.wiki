@@ -10,7 +10,7 @@
 
 - [Autoria de relatórios](Autoria-de-relatorios)
 - [Fontes de dados](Fontes-de-dados)
-- [Expressões e formatação](Expressoes-e-formatacao)
+- [Expressões, formatação e funções C#](Expressoes-e-formatacao)
 - [Tablix e paginação](Tablix-e-paginacao)
 - [Matrizes consolidadas e por mestre](Matrizes-consolidadas-e-por-mestre)
 - [Formatos e RDL](Formatos-e-RDL)

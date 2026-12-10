@@ -1,17 +1,19 @@
 ## ASP.NET Core
 
-O pacote `AndersonN.Omni.Report.Hosting.AspNetCore` oferece `AddReporting` para compor o motor. O registro inclui Skia e os exportadores PDF e XLSX por padrão. O `ReportingBuilder` permite configurar renderização, adicionar DOCX, escolher um driver e registrar fontes.
+O pacote `AndersonN.Omni.Report.Hosting.AspNetCore` oferece `AddReporting` para compor o motor. Na versão 0.1.1, o registro inclui Skia e os exportadores PDF e XLSX por padrão. Na `main`, selecione os exportadores que o host oferece com as extensões dos respectivos pacotes. Para o exemplo abaixo, referencie o projeto ou pacote `Output.Docx`. [Guia de migração](https://github.com/afernandes/Omni.Report/blob/main/docs/migracao-hosting-p1.md)
 
 ```csharp
 using Reporting.Hosting;
 
 var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddReporting(opcoes => opcoes.UseDocxOutput());
+builder.Services.AddReporting(reporting => reporting.UseDocxOutput());
 var app = builder.Build();
 app.Run();
 ```
 
 O host define os próprios endpoints, autenticação, autorização e regras de parâmetros. Para um download, resolva a fonte autorizada, monte um `PaginationRequest`, passe o cancelamento da requisição e retorne o stream ou arquivo com o tipo de conteúdo correto. Para relatórios preparados, mantenha o documento e seu armazenamento disponíveis até terminar a saída.
+
+Use `AddReporting(reporting => reporting.UseFunctions(...))` para publicar funções da aplicação no editor e no paginador do host. [Exemplo completo de registro de funções C#](Expressoes-e-formatacao#registrar-funções-c-da-aplicação)
 
 ## Blazor Web App e MAUI Hybrid
 

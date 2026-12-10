@@ -9,6 +9,7 @@
 | Gerar um PDF ou rodar as amostras | [Primeiros passos](Primeiros-passos) |
 | Escolher as bibliotecas para o seu aplicativo | [Instalação e pacotes](Instalacao-e-pacotes) |
 | Desenhar um relatório e exibi-lo no Blazor | [Designer visual](Designer-visual) e [ReportViewer](ReportViewer) |
+| Testar uma expressão por registro ou expor funções C# ao Designer | [Expressões e formatação](Expressoes-e-formatacao) |
 | Traduzir o Viewer e o Designer ou acrescentar um idioma | [Localização e idiomas](Localizacao) |
 | Conectar dados, agrupar registros ou criar uma matriz | [Fontes de dados](Fontes-de-dados) e [Tablix e paginação](Tablix-e-paginacao) |
 | Configurar uma matriz consolidada ou por loja e conferir as saídas em PDF e XLSX | [Guia prático do PR #316](Matrizes-consolidadas-e-por-mestre) |

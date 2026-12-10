@@ -6,6 +6,8 @@ Abra `/designer` na aplicação de amostra. Configure o papel, adicione itens pe
 
 No PR #316, o exemplo **23 · Sales by store** permite experimentar **Detail dataset** na banda e **Master relation** no Tablix. [Configurar uma matriz consolidada ou por loja](Matrizes-consolidadas-e-por-mestre)
 
+Para validar trechos entre chaves ou testar a medida da matriz com a loja selecionada, siga o passo a passo do editor. [Testar uma expressão no Designer](Expressoes-e-formatacao#testar-uma-expressão-no-designer)
+
 ## Integrar em um aplicativo Blazor
 
 1. Referencie `AndersonN.Omni.Report.Designer.Blazor` e habilite a interatividade no aplicativo.
