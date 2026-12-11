@@ -37,6 +37,55 @@ dotnet new omni-report-componentlib -n Northwind.Wizard.Components --component-n
 dotnet build ./Northwind.Wizard.Components -c Release
 ```
 
+## Instalar o template de item
+
+O pacote do PR #328 contém apenas o modelo de projeto. Para adicionar componentes a uma biblioteca existente, baixe o [pacote de templates 0.2.0-alpha.2](https://raw.githubusercontent.com/wiki/afernandes/Omni.Report/arquivos/AndersonN.Omni.Report.Templates.0.2.0-alpha.2.nupkg), que inclui os modelos de projeto e de item. A biblioteca continua usando os pacotes do motor `0.2.0-alpha`.
+
+```powershell
+dotnet new install ./AndersonN.Omni.Report.Templates.0.2.0-alpha.2.nupkg --force
+dotnet new list omni-report-component --type item
+```
+
+O `--force` acima se aplica à instalação do pacote. Para gerar fontes na biblioteca, use o comando de criação abaixo sem essa opção. O template de item é executado pelo terminal, inclusive pelo terminal integrado do Visual Studio.
+
+## Adicionar um segundo componente à biblioteca
+
+Execute o comando **na pasta que contém o arquivo de projeto**. Por exemplo, se a biblioteca `Northwind.Wizard.Components` já possui `RenewalStamp`, acrescente um selo de garantia:
+
+```powershell
+dotnet new omni-report-component -n WarrantyBadge --namespace Northwind.Wizard.Components --component-id northwind.warranty-badge
+dotnet build -c Release
+```
+
+O item cria somente `WarrantyBadgeElement.cs` e `WarrantyBadgeExtensions.cs`. O SDK inclui esses fontes na compilação da biblioteca. Use um nome de tipo válido em C#, o namespace real da biblioteca e um identificador persistente diferente para cada componente. Use `--dry-run` para conferir os caminhos antes da geração. Se já houver arquivos que seriam sobrescritos, a CLI interrompe a operação.
+
+Registre os dois tipos no catálogo usado pela toolbox e pelos leitores REPX e REPJSON:
+
+```csharp
+using Northwind.Wizard.Components;
+using Reporting.Components;
+
+var catalog = ReportComponentCatalog.Empty
+    .With<RenewalStampElement>()
+    .With<WarrantyBadgeElement>();
+```
+
+No Code First, ambos ficam disponíveis na mesma banda:
+
+```csharp
+using Northwind.Wizard.Components;
+using Reporting.CodeFirst;
+
+var report = ReportBuilder.Create("Contracts")
+    .Detail(detail =>
+    {
+        detail.Height(32);
+        detail.RenewalStamp("Original warranty").At(0, 0);
+        detail.WarrantyBadge("Renewed contract").At(0, 15);
+    })
+    .Build();
+```
+
 ## 3. Usar no aplicativo
 
 Adicione uma referência à biblioteca gerada. O arquivo `RenewalStampElement.cs` define a propriedade `Caption` e o desenho. O arquivo `RenewalStampExtensions.cs` fornece o método fluente.
