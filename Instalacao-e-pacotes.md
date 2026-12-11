@@ -1,5 +1,7 @@
 ## Escolha a distribuição
 
+[Criar uma biblioteca com o template do Visual Studio ou dotnet new](Template-de-biblioteca-de-componentes)
+
 - **NuGet publicado** para integrar uma versão lançada. Mantenha os pacotes OmniReport da aplicação na mesma versão.
 - **Código em `main`** para executar os exemplos e experimentar recursos em desenvolvimento. Esta wiki acompanha essa linha. Consulte as [Releases](https://github.com/afernandes/Omni.Report/releases) para descobrir o que já foi publicado.
 

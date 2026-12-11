@@ -24,4 +24,5 @@ Para navegar pelos casos prontos, abra a [Galeria e exemplos](Galeria-e-exemplos
 
 - [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
 - [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
+- [Criar uma biblioteca com o template do Visual Studio ou dotnet new](Template-de-biblioteca-de-componentes)
 - [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)

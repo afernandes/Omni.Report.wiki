@@ -1,5 +1,7 @@
 # Tutorial · criar um componente de relatório
 
+[Criar uma biblioteca com o template do Visual Studio ou dotnet new](Template-de-biblioteca-de-componentes)
+
 Os exemplos usam .NET 10 e a [revisão do PR #327](https://github.com/afernandes/Omni.Report/tree/46d6a67258321d57585a3c29e1bdab88a704900f). A release 0.1.1 é anterior a estas APIs.
 
 Este tutorial constrói o selo do exemplo 29 em uma biblioteca separada. Ao final, o mesmo modelo pode ser inserido pela toolbox, criado em C# e reaberto a partir de um arquivo.
