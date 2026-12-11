@@ -18,6 +18,9 @@
 **Integrar ao aplicativo**
 
 - [Designer visual](Designer-visual)
+- [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
+- [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
+- [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)
 - [ReportViewer](ReportViewer)
 - [Localização e idiomas](Localizacao)
 - [Hospedagem e DI](Hospedagem-e-DI)

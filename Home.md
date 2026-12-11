@@ -19,3 +19,9 @@
 Para navegar pelos casos prontos, abra a [Galeria e exemplos](Galeria-e-exemplos). Se algo falhar no build, na visualização ou na saída, consulte [Diagnóstico e operação](Diagnostico-e-operacao).
 
 [Repositório](https://github.com/afernandes/Omni.Report) · [Releases](https://github.com/afernandes/Omni.Report/releases) · [Licença MIT](https://github.com/afernandes/Omni.Report/blob/main/LICENSE)
+
+## Propriedades e componentes personalizados
+
+- [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
+- [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
+- [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)

@@ -28,3 +28,9 @@ Para abrir dados SQL ao vivo, adicione o pacote `Designer.Blazor.DataConnect` e 
 [Integração completa da amostra](https://github.com/afernandes/Omni.Report/tree/main/samples/Reporting.Samples.BlazorServer) · [Assets em App.razor](https://github.com/afernandes/Omni.Report/blob/main/samples/Reporting.Samples.BlazorServer/Components/App.razor) · [Guia do Designer](https://github.com/afernandes/Omni.Report/blob/main/docs/designer.md)
 
 Para exibir os controles em outro idioma ou personalizar uma tradução do aplicativo, consulte [Localização e idiomas](Localizacao).
+
+## Propriedades e componentes personalizados
+
+- [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
+- [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
+- [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)

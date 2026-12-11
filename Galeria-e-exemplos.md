@@ -32,3 +32,9 @@
 - `Reporting.Samples.MauiHybrid` para integração em uma aplicação híbrida.
 
 [Código das amostras](https://github.com/afernandes/Omni.Report/tree/main/samples) · [Arquivos de demonstração versionados](https://github.com/afernandes/Omni.Report/tree/main/out-novos)
+
+## Propriedades e componentes personalizados
+
+- [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
+- [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
+- [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)

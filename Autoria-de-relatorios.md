@@ -37,3 +37,9 @@ File.WriteAllBytes("canvas.png", canvas.GetPagePng(0));
 Ao usar papel contínuo, use `ContinuousPageOptions` para controlar altura, pixels e quantidade de operações de desenho. Valide a altura final e a resolução antes de integrar à impressão física.
 
 [Catálogo de elementos](https://github.com/afernandes/Omni.Report/blob/main/docs/spec/03-report-items.md) · [Canvas em detalhe](https://github.com/afernandes/Omni.Report/blob/main/docs/low-level-canvas.md) · [Tablix e paginação](Tablix-e-paginacao)
+
+## Propriedades e componentes personalizados
+
+- [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
+- [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
+- [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)
