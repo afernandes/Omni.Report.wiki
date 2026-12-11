@@ -19,6 +19,8 @@ O host fornece parâmetros em `PaginationRequest.Parameters`. Quando não há va
 
 Para mestre-detalhe e sub-relatórios, documente a chave de relação e teste um mestre sem filhos, várias linhas para o mesmo mestre e as quebras de página. Use um resolvedor de sub-relatórios quando a definição referenciar um relatório pelo ID.
 
+Para atualizar as opções de um campo conforme o valor de outro, consulte [parâmetros em cascata no Designer e no Viewer](Parametros-de-relatorio).
+
 ## Conexões no Designer
 
 O pacote `Designer.Blazor.DataConnect` é uma integração opcional. O host autoriza o acesso, configura o `ISecretResolver` e decide quais conexões podem executar operações de schema, teste e preview. Guarde credenciais fora das definições exportadas. A capacidade de ler dados incrementalmente depende da forma do relatório, mesmo quando o provedor retorna um enumerador assíncrono.

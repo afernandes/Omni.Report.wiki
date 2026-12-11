@@ -11,6 +11,10 @@ No modelo bandado, uma banda de relatório costuma aparecer uma vez, uma banda d
 
 Na revisão do PR #316, a repetição por registro exige uma fonte explícita na banda de detalhe. Listagens que dependiam da primeira fonte cadastrada precisam indicar essa fonte ao migrar. [Escolher a fonte do detalhe e da matriz](Matrizes-consolidadas-e-por-mestre)
 
+## Parâmetros no Code First
+
+Use `AddMultiple<T>()` para vários padrões tipados e `AddExpression<T>()` para um padrão calculado. [Exemplo com estados, cidades e data](Parametros-de-relatorio).
+
 ## Elementos e coordenadas
 
 Reposicione texto, imagens, linhas, retângulos e demais itens usando as coordenadas da banda. Trabalhe em milímetros ao construir o layout e respeite margens e área útil. Consulte o catálogo para códigos de barras, gráficos, mapas, KPIs, sub-relatórios, bookmarks e ações. Confirme o resultado no formato de saída escolhido, sobretudo para fontes, imagens e elementos interativos.

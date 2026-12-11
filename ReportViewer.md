@@ -10,6 +10,10 @@ O `ReportViewer` é uma biblioteca Razor para páginas, zoom, navegação por se
 
 Para um documento preparado, use `<ReportViewer PreparedReport="@documento" />`. Se ambas as propriedades forem preenchidas, a versão preparada tem prioridade. O componente que preparou o documento deve mantê-lo vivo até o Viewer encerrar seu uso e descartá-lo em seguida. Quando trocar de relatório, cancele a preparação que ficou obsoleta.
 
+## Valores do leitor e do aplicativo
+
+Para solicitar valores antes da preparação, use `ReportViewerSource`. Confira [como definir valores iniciais, fixar a empresa e resolver listas em cascata](Parametros-de-relatorio).
+
 ## Páginas, seções e cache
 
 O Viewer cria a imagem da primeira página, renderiza as demais durante a navegação e mantém um cache de até três PNGs por instância. Alterar a resolução invalida esse cache. Marcadores e rótulos de mapa formam as seções quando o documento tem esse índice. No caso **Dispatch register**, a página demonstra 100 páginas em dez seções.

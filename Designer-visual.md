@@ -8,6 +8,12 @@ No PR #316, o exemplo **23 · Sales by store** permite experimentar **Detail dat
 
 Para validar trechos entre chaves ou testar a medida da matriz com a loja selecionada, siga o passo a passo do editor. [Testar uma expressão no Designer](Expressoes-e-formatacao#testar-uma-expressão-no-designer)
 
+## Dados e estrutura
+
+Na guia **Dados**, expanda Fontes de dados, Parâmetros ou Variáveis. Use a busca e os botões da própria linha. A engrenagem edita a fonte e o lápis abre o parâmetro. A criação e a edição usam um rascunho. Veja [como configurar parâmetros e cascatas](Parametros-de-relatorio).
+
+Na guia **Estrutura**, expanda uma banda para localizar e selecionar os objetos. As ações ficam alinhadas na linha do objeto. Use **Ctrl+Z** para desfazer uma exclusão e **Ctrl+Y** para refazê-la.
+
 ## Integrar em um aplicativo Blazor
 
 1. Referencie `AndersonN.Omni.Report.Designer.Blazor` e habilite a interatividade no aplicativo.

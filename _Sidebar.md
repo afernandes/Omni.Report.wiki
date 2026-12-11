@@ -17,6 +17,7 @@
 
 **Integrar ao aplicativo**
 
+- [Parâmetros de relatório](Parametros-de-relatorio)
 - [Designer visual](Designer-visual)
 - [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
 - [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
