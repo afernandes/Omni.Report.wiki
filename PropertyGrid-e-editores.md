@@ -147,6 +147,7 @@ Para agrupar linhas de uma extensão com as mesmas contagens, foco por teclado e
 
 ```razor
 @using Reporting.Designer.Blazor.PropertyEditing
+@using Reporting.Designer.Blazor.PropertyEditing.Sections
 @inherits PropertySectionComponent
 
 <PropertyCategory Title="Renewal">
