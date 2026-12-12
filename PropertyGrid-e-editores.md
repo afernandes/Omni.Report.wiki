@@ -158,3 +158,7 @@ Para agrupar linhas de uma extensão com as mesmas contagens, foco por teclado e
 ```
 
 Ao registrar uma seção, escolha propriedades que precisem de um fluxo de edição próprio. Para trocar apenas o calendário de um campo, basta o registro com `ForProperty` mostrado acima.
+
+## Editar o componente inteiro
+
+A partir do PR #332, o host pode registrar um diálogo para o duplo clique e a tecla F2. Veja o exemplo do selo com prévia e confirmação em uma operação de histórico em [Edição direta de texto e editores de componentes](Editores-de-componentes).

@@ -51,3 +51,7 @@ O atalho `ExpiryBadge(...)` chama `BandContent.Element(...)`. Uma extensão pode
 O paginador avalia as expressões e chama `CreateVisual(culture)` na instância resultante. O selo devolve um `LabelElement`. O motor aplica a posição, o estilo, a borda e as interações do selo à raiz desse visual. Prévia e PDF consomem as primitivas da mesma paginação. A projeção deve ser determinística, pois medição e desenho podem chamá-la separadamente. Exportadores orientados a dados, como planilhas, e a conversão para RDL têm contratos próprios.
 
 [Como criar seu próprio componente](Criar-componentes-de-relatorio).
+
+## Editar o componente inteiro
+
+A partir do PR #332, o host pode registrar um diálogo para o duplo clique e a tecla F2. Veja o exemplo do selo com prévia e confirmação em uma operação de histórico em [Edição direta de texto e editores de componentes](Editores-de-componentes).

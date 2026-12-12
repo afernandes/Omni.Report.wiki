@@ -19,6 +19,7 @@
 
 - [Parâmetros de relatório](Parametros-de-relatorio)
 - [Designer visual](Designer-visual)
+- [Edição direta de texto e editores de componentes](Editores-de-componentes)
 - [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
 - [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
 - [Criar uma biblioteca com o template do Visual Studio ou dotnet new](Template-de-biblioteca-de-componentes)

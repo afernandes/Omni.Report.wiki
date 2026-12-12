@@ -23,6 +23,7 @@ Para navegar pelos casos prontos, abra a [Galeria e exemplos](Galeria-e-exemplos
 
 ## Propriedades e componentes personalizados
 
+- [Edição direta de texto e editores de componentes](Editores-de-componentes)
 - [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
 - [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
 - [Criar uma biblioteca com o template do Visual Studio ou dotnet new](Template-de-biblioteca-de-componentes)

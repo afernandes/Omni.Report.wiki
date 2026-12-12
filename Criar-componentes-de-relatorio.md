@@ -153,3 +153,7 @@ public static class ExpiryBadgeReport
 3. Gere a prévia e o PDF e compare o texto e a borda. Abra em outro host sem o registro e confira o identificador no diagnóstico.
 
 Execute `dotnet test tests/Blazor/Reporting.Designer.Blazor.Tests --filter FullyQualifiedName~ExpiryBadgeTests` na raiz do repositório. [Testes do componente](https://github.com/afernandes/Omni.Report/blob/46d6a67258321d57585a3c29e1bdab88a704900f/tests/Blazor/Reporting.Designer.Blazor.Tests/ExpiryBadgeTests.cs) · [Uso no Designer e no Code First](Selo-de-vencimento).
+
+## Editar o componente inteiro
+
+A partir do PR #332, o host pode registrar um diálogo para o duplo clique e a tecla F2. Veja o exemplo do selo com prévia e confirmação em uma operação de histórico em [Edição direta de texto e editores de componentes](Editores-de-componentes).

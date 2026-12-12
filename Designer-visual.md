@@ -8,6 +8,10 @@ No PR #316, o exemplo **23 · Sales by store** permite experimentar **Detail dat
 
 Para validar trechos entre chaves ou testar a medida da matriz com a loja selecionada, siga o passo a passo do editor. [Testar uma expressão no Designer](Expressoes-e-formatacao#testar-uma-expressão-no-designer)
 
+## Editar na página
+
+Use o duplo clique, F2 ou o menu de contexto para editar o componente selecionado. Para abrir expressões, use F8. Veja o guia de [Edição direta de texto e editores de componentes](Editores-de-componentes).
+
 ## Dados e estrutura
 
 Na guia **Dados**, expanda Fontes de dados, Parâmetros ou Variáveis. Use a busca e os botões da própria linha. A engrenagem edita a fonte e o lápis abre o parâmetro. A criação e a edição usam um rascunho. Veja [como configurar parâmetros e cascatas](Parametros-de-relatorio).
