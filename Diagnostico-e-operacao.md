@@ -4,6 +4,7 @@
 | --- | --- |
 | `NETSDK1147` na solução Windows | Confirme o SDK selecionado por `global.json` e a workload `maui-windows`. O CI a instala antes de restaurar |
 | `NETSDK1150` na amostra MAUI Android | A compilação opcional da amostra pode encontrar a referência ao executável CodeFirst com outro modo de implantação. Reproduza na versão usada e diferencie este build do job do driver Android |
+| `FONT001`, `FONT002` ou texto com largura diferente | [Verifique as famílias e variantes disponíveis](Fontes-e-tipografia) no Designer e no processo de saída. |
 | Designer sem estilos ou ações | Verifique `MapStaticAssets()`, interatividade, ordem do CSS e respostas dos assets `_content/Reporting.Designer.Blazor/...` |
 | Viewer vazio ou sessão encerrada | Confirme as páginas disponíveis, o ciclo de vida do `PreparedReport` e o stream temporário |
 | Campo vazio ou coluna ausente | Confira nome da fonte registrada, alias do campo, tipo e valores devolvidos pelo provedor |

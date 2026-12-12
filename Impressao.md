@@ -15,6 +15,8 @@ O Viewer usa primeiro seu parâmetro `Printer`, depois um `IReportPrinter` regis
 
 `IPageReportPrinter` permite aos drivers compatíveis ler páginas sob demanda de um documento preparado. ESC/POS e Windows Spooler têm essa integração. No Designer, a impressão por navegador usa `AddOmniReportDesignerPrinting()`, com integração nativa opcional conforme o host.
 
+Para imprimir com uma fonte privada no Windows, configure o catálogo no processo de impressão e confira as variantes aceitas pelo GDI+. Veja [fontes e tipografia](Fontes-e-tipografia).
+
 ## Valide antes de usar em produção
 
 - Para ESC/POS, teste as larguras de 58 ou 80 mm, densidade, corte e o transporte do modelo. Um `StreamEscPosTransport` permite inspecionar os bytes sem enviar à impressora.

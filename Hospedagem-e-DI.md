@@ -15,6 +15,8 @@ O host define os próprios endpoints, autenticação, autorização e regras de 
 
 Use `AddReporting(reporting => reporting.UseFunctions(...))` para publicar funções da aplicação no editor e no paginador do host. [Exemplo completo de registro de funções C#](Expressoes-e-formatacao#registrar-funções-c-da-aplicação)
 
+Para registrar famílias privadas em `AddReporting`, definir uma fonte padrão para o Designer ou isolar um trabalho com `ReportFonts.Use`, siga o [guia de fontes da aplicação](Fontes-e-tipografia).
+
 ## Blazor Web App e MAUI Hybrid
 
 - Em Blazor Server, use os serviços Razor e a renderização interativa, com os assets mapeados. A amostra registra Designer, Viewer, exportadores e impressão.

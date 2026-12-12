@@ -30,6 +30,8 @@ Cada cabeçalho mostra quantos itens estão disponíveis naquela categoria. **La
 Clique no cabeçalho para abrir ou recolher só aquela categoria. Pelo teclado, use **Tab** ou **Shift+Tab** até o cabeçalho e pressione **Enter** ou **Espaço**. A contagem continua visível quando a categoria está recolhida. Ao escolher um resultado na busca, o Designer abre a categoria correspondente e leva o foco até a propriedade.
 
 
+Em **Aparência → Fonte**, expanda a linha para aplicar uma expressão só à família, ao tamanho ou ao estilo. Veja o [exemplo com prévia da seleção](Fontes-e-tipografia).
+
 ## Personalizar o editor de uma única propriedade
 
 O Designer permite substituir o editor de uma propriedade por um componente Blazor da aplicação. A linha mantém o botão **fx**, a remoção do vínculo e a restauração do valor padrão. O literal e a expressão têm armazenamento independente. Remover a expressão revela o literal anterior. O Designer registra as alterações no histórico para desfazer e refazer.

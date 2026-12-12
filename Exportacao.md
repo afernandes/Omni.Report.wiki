@@ -11,6 +11,8 @@
 
 `Output` define `IReportExporter`. Registre apenas os exportadores necessários no host. `Output.All` e `AddOmniReportExporters()` registram PDF, XLSX, DOCX, HTML, SVG, CSV, JSON, XML e Markdown. Para imagens, use o pacote específico.
 
+O SVG pode incorporar as faces usadas na página mediante autorização explícita do host. O PDF segue regras próprias. Veja [como configurar a distribuição de fontes](Fontes-e-tipografia).
+
 ## Exportação de documento preparado
 
 O JSON usa `IPageReportExporter` para ler diretamente as páginas preparadas. A faixa é inclusiva e começa em 1. Um exportador sem essa capacidade pode materializar a seleção ao usar as extensões do contrato.

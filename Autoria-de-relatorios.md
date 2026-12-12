@@ -11,6 +11,8 @@ No modelo bandado, uma banda de relatório costuma aparecer uma vez, uma banda d
 
 Na revisão do PR #316, a repetição por registro exige uma fonte explícita na banda de detalhe. Listagens que dependiam da primeira fonte cadastrada precisam indicar essa fonte ao migrar. [Escolher a fonte do detalhe e da matriz](Matrizes-consolidadas-e-por-mestre)
 
+Consulte o [exemplo de tipografia no Code First e no Canvas](Fontes-e-tipografia) para usar o mesmo catálogo da medição até a exportação.
+
 ## Parâmetros no Code First
 
 Use `AddMultiple<T>()` para vários padrões tipados e `AddExpression<T>()` para um padrão calculado. [Exemplo com estados, cidades e data](Parametros-de-relatorio).
