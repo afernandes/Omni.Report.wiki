@@ -1,5 +1,11 @@
 ## Criar e salvar um relatório
 
+Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tree/8d0c4e9e697101120674e82a1f61e8be8cc70716). A versão 0.1.1 é anterior a esta entrega.
+
+- [Criar uma matriz pelo assistente, organizar a tela e analisar problemas](Designer-espaco-de-trabalho)
+- [Editar por toque, ajustar o zoom e usar a prévia](Designer-movel)
+- [Buscar, filtrar e marcar propriedades favoritas](PropertyGrid-e-editores)
+
 Abra `/designer` na aplicação de amostra. Configure o papel, adicione itens pela caixa de ferramentas e ajuste propriedades no painel lateral. Configure as fontes e os campos antes de usar expressões. Use o preview para conferir o efeito de agrupamentos, mesclagens e quebras de página e salve a definição em REPX.
 
 ![Designer do OmniReport com canvas e painel de propriedades](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/designer-light.png)

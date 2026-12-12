@@ -19,6 +19,8 @@
 
 - [Parâmetros de relatório](Parametros-de-relatorio)
 - [Designer visual](Designer-visual)
+- [Modelos, comandos e prévia](Designer-espaco-de-trabalho)
+- [Designer no celular e no tablet](Designer-movel)
 - [Edição direta de texto e editores de componentes](Editores-de-componentes)
 - [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
 - [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
