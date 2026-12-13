@@ -32,6 +32,8 @@ Clique no cabeçalho para abrir ou recolher só aquela categoria. Pelo teclado, 
 
 Em **Aparência → Fonte**, expanda a linha para aplicar uma expressão só à família, ao tamanho ou ao estilo. Veja o [exemplo com prévia da seleção](Fontes-e-tipografia).
 
+Em **Aparência**, escolha uma [cor do tema ou um gradiente por ângulo](Cores-e-preenchimentos). Use **fx** na linha da propriedade para configurar uma expressão.
+
 ## Personalizar o editor de uma única propriedade
 
 O Designer permite substituir o editor de uma propriedade por um componente Blazor da aplicação. A linha mantém o botão **fx**, a remoção do vínculo e a restauração do valor padrão. O literal e a expressão têm armazenamento independente. Remover a expressão revela o literal anterior. O Designer registra as alterações no histórico para desfazer e refazer.

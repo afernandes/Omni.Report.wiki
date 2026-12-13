@@ -13,6 +13,8 @@
 
 O SVG pode incorporar as faces usadas na página mediante autorização explícita do host. O PDF segue regras próprias. Veja [como configurar a distribuição de fontes](Fontes-e-tipografia).
 
+Para manter a identidade visual da empresa, [aplique a paleta antes da paginação](Cores-e-preenchimentos). O RDL aproxima os novos gradientes e a saída tabular XLSX não os reproduz.
+
 ## Exportação de documento preparado
 
 O JSON usa `IPageReportExporter` para ler diretamente as páginas preparadas. A faixa é inclusiva e começa em 1. Um exportador sem essa capacidade pode materializar a seleção ao usar as extensões do contrato.

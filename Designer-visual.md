@@ -5,6 +5,7 @@ Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tre
 - [Criar uma matriz pelo assistente, organizar a tela e analisar problemas](Designer-espaco-de-trabalho)
 - [Editar por toque, ajustar o zoom e usar a prévia](Designer-movel)
 - [Testar uma fonte na seleção e editar família, tamanho e estilo](Fontes-e-tipografia)
+- [Ajustar cores e gradientes, conferir contraste e substituir cores em grupo](Cores-e-preenchimentos)
 - [Buscar, filtrar e marcar propriedades favoritas](PropertyGrid-e-editores)
 
 Abra `/designer` na aplicação de amostra. Configure o papel, adicione itens pela caixa de ferramentas e ajuste propriedades no painel lateral. Configure as fontes e os campos antes de usar expressões. Use o preview para conferir o efeito de agrupamentos, mesclagens e quebras de página e salve a definição em REPX.

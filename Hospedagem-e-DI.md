@@ -17,6 +17,8 @@ Use `AddReporting(reporting => reporting.UseFunctions(...))` para publicar funç
 
 Para registrar famílias privadas em `AddReporting`, definir uma fonte padrão para o Designer ou isolar um trabalho com `ReportFonts.Use`, siga o [guia de fontes da aplicação](Fontes-e-tipografia).
 
+Para oferecer cores corporativas ou resolver a marca por empresa, veja [paletas da aplicação e registro de `ReportPalette`](Cores-e-preenchimentos).
+
 ## Blazor Web App e MAUI Hybrid
 
 - Em Blazor Server, use os serviços Razor e a renderização interativa, com os assets mapeados. A amostra registra Designer, Viewer, exportadores e impressão.

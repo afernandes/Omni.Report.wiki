@@ -13,6 +13,8 @@ Na revisão do PR #316, a repetição por registro exige uma fonte explícita na
 
 Consulte o [exemplo de tipografia no Code First e no Canvas](Fontes-e-tipografia) para usar o mesmo catálogo da medição até a exportação.
 
+Veja como [usar cores semânticas e gradientes no Code First e no Canvas](Cores-e-preenchimentos).
+
 ## Parâmetros no Code First
 
 Use `AddMultiple<T>()` para vários padrões tipados e `AddExpression<T>()` para um padrão calculado. [Exemplo com estados, cidades e data](Parametros-de-relatorio).
