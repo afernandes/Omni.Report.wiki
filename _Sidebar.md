@@ -4,6 +4,8 @@
 
 - [Primeiros passos](Primeiros-passos)
 - [Instalação e pacotes](Instalacao-e-pacotes)
+- [Matriz NuGet por cenário](Matriz-de-pacotes-NuGet)
+- [Canvas e documentos](Canvas-e-documentos)
 - [Galeria e exemplos](Galeria-e-exemplos)
 
 **Criar relatórios**
@@ -38,7 +40,7 @@
 
 **Manter e contribuir**
 
-- [Arquitetura](Arquitetura)
+- [Arquitetura modular](Arquitetura)
 - [Diagnóstico e operação](Diagnostico-e-operacao)
 - [Segurança](Seguranca)
 - [Desenvolvimento e contribuição](Desenvolvimento-e-contribuicao)

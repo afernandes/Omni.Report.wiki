@@ -18,17 +18,17 @@ dotnet run --project samples/Reporting.Samples.BlazorServer
 
 Use o endereço exibido pelo ASP.NET Core. A rota `/designer` abre a autoria visual, `/samples-repx` lista definições prontas e `/report/dispatch-register` demonstra a navegação do Viewer entre páginas e seções.
 
-## Gere um PDF em um console
+## Gere um PDF em um console com a versão publicada 0.1.1
 
 Use este exemplo para uma execução local. Antes de adotar uma versão em produção, confira a [página de segurança](Seguranca), que registra um aviso de restauração encontrado na versão publicada 0.1.1.
 
 ```bash
 dotnet new console --framework net10.0 -n PrimeiroRelatorio
 cd PrimeiroRelatorio
-dotnet add package AndersonN.Omni.Report.CodeFirst
-dotnet add package AndersonN.Omni.Report.Layout
-dotnet add package AndersonN.Omni.Report.Rendering.Skia
-dotnet add package AndersonN.Omni.Report.Output.Pdf
+dotnet add package AndersonN.Omni.Report.CodeFirst --version 0.1.1
+dotnet add package AndersonN.Omni.Report.Layout --version 0.1.1
+dotnet add package AndersonN.Omni.Report.Rendering.Skia --version 0.1.1
+dotnet add package AndersonN.Omni.Report.Output.Pdf --version 0.1.1
 ```
 
 Substitua `Program.cs` pelo exemplo:
@@ -63,6 +63,6 @@ Console.WriteLine(Path.GetFullPath("vendas.pdf"));
 
 Execute `dotnet run`. O PDF deve mostrar os dois produtos e os valores formatados em pt-BR. A área útil horizontal é de 170 mm em A4 com margens laterais de 20 mm.
 
-Ao executar esse tutorial com o código do PR #316, acrescente `.DetailDataSet("Vendas")` após `.DataSource("Vendas", vendas)` para imprimir uma linha por produto. [Migração do detalhe e exemplos](Matrizes-consolidadas-e-por-mestre)
+Na [distribuição modular](Matriz-de-pacotes-NuGet), use `CodeFirst` e `Output.Pdf` da mesma compilação, importe `using Reporting.Output;` e acrescente `.DetailDataSet("Vendas")` após `.DataSource("Vendas", vendas)` para imprimir uma linha por produto. [Migração do detalhe e exemplos](Matrizes-consolidadas-e-por-mestre)
 
 [Instalação e pacotes](Instalacao-e-pacotes) · [Autoria de relatórios](Autoria-de-relatorios) · [Galeria e exemplos](Galeria-e-exemplos)

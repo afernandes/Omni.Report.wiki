@@ -11,7 +11,7 @@ O Designer cria documentos em **`.omnireport`**. Cada relatório mantém uma pá
 | Revisar o código Lua e os recursos em Git | Diretório de projeto com `manifest.json`, `report.json` e arquivos auxiliares |
 | Recuperar modelos anteriores | Abrir REPX ou REPJSON e salvar uma cópia no novo formato |
 | Trocar modelos com SSRS | Usar o importador e o exportador RDL e revisar os avisos |
-| Reabrir o desenho já preparado do Canvas | Continuar usando `.repdoc` |
+| Reabrir o desenho já preparado do Canvas | [Gravar e reabrir um .repdoc](Canvas-e-documentos) |
 
 ## Designer e aplicativos existentes
 

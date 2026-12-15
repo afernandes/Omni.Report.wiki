@@ -7,7 +7,9 @@
 | Você quer… | Abra |
 | --- | --- |
 | Gerar um PDF ou rodar as amostras | [Primeiros passos](Primeiros-passos) |
-| Escolher as bibliotecas para o seu aplicativo | [Instalação e pacotes](Instalacao-e-pacotes) |
+| Escolher as bibliotecas para o seu aplicativo | [Instalação](Instalacao-e-pacotes) · [Matriz NuGet por cenário](Matriz-de-pacotes-NuGet) |
+| Desenhar um comprovante, guardar a segunda via e imprimir | [Canvas e documentos](Canvas-e-documentos) |
+| Entender o que cada módulo traz para a aplicação | [Arquitetura modular](Arquitetura) |
 | Criar um relatório a partir de um modelo ou editar pelo celular | [Espaço de trabalho](Designer-espaco-de-trabalho) e [Designer móvel](Designer-movel) |
 | Escolher fontes, registrar TTF ou OTF e conferir o PDF | [Fontes e tipografia](Fontes-e-tipografia) |
 | Configurar cores, gradientes e temas por empresa | [Cores e preenchimentos](Cores-e-preenchimentos) |

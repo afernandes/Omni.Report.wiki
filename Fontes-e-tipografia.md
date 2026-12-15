@@ -78,7 +78,7 @@ var report = ReportBuilder.Create("Sales")
     .Build();
 
 using var canvas = new SkiaRenderingContext();
-canvas.BeginPage(PageSetup.A4Portrait);
+canvas.BeginPage(PhysicalPageSetup.A4Portrait);
 canvas.DrawText("Total",
     new Rectangle(Unit.FromMm(1), Unit.FromMm(1), Unit.FromMm(45), Unit.FromMm(8)),
     new TextStyle(new Font("Inter", 12), Color.Black));

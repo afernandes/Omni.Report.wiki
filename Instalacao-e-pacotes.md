@@ -7,17 +7,13 @@
 
 O ID NuGet usa `AndersonN.Omni.Report.`. As APIs C# ficam em `Reporting.*` e as bibliotecas Razor usam `_content/Reporting.Designer.Blazor` e `_content/Reporting.Viewer.Blazor`.
 
-| Necessidade | Sufixos dos pacotes |
-| --- | --- |
-| Autoria fluente e paginação | `CodeFirst`, `Layout` |
-| Renderização | `Rendering.Skia` ou `Rendering.Gdi` para Windows |
-| Designer e Viewer | `Designer.Blazor`, `Viewer.Blazor`. Para conexões SQL no Designer, `Designer.Blazor.DataConnect` |
-| Formatos de saída | `Output` para o contrato, `Output.Pdf`, `Output.Excel`, `Output.Docx` e demais formatos individuais |
-| Registro de exportadores de uso comum | `Output.All`. Veja os formatos exatos em [Exportação](Exportacao) |
-| Dados externos | `DataSources.AdoNet`, `DataSources.Sqlite`, `DataSources.PostgreSql`, `DataSources.SqlServer`, `DataSources.MySql`, `DataSources.Json`, `DataSources.Xml`, `DataSources.WebService`, `DataSources.FileSystem` |
-| Impressão | `Printing`, `Printing.WindowsSpooler`, `Printing.EscPos` ou o driver Android conforme o TFM |
-| Hospedagem e serialização | `Hosting.AspNetCore`, `Serialization` |
-| Recursos opcionais | `Barcode`, `Maps`, `Expressions.Roslyn` para execução explícita de C# confiável |
+## Escolha os pacotes
+
+Consulte a **[matriz NuGet por cenário](Matriz-de-pacotes-NuGet)** para distinguir referências diretas e transitivas, montar um feed local e conferir o resultado. Os módulos da R10 ainda não fazem parte da versão 0.1.1.
+
+- [Canvas e documentos](Canvas-e-documentos) para PDF direto, gravação e segunda via.
+- [Arquitetura modular](Arquitetura) para entender quando entram Core e Layout.
+- [Exportação](Exportacao) e [impressão](Impressao) para escolher adaptadores.
 
 ## Plataforma
 

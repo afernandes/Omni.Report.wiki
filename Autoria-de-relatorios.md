@@ -33,7 +33,7 @@ using Reporting.Rendering.Skia;
 using Reporting.Styling;
 
 using var canvas = new SkiaRenderingContext();
-canvas.BeginPage(PageSetup.A4Portrait);
+canvas.BeginPage(PhysicalPageSetup.A4Portrait);
 canvas.DrawRectangle(
     new Rectangle(Unit.FromMm(20), Unit.FromMm(20), Unit.FromMm(120), Unit.FromMm(20)),
     pen: null,
@@ -41,6 +41,8 @@ canvas.DrawRectangle(
 canvas.EndPage();
 File.WriteAllBytes("canvas.png", canvas.GetPagePng(0));
 ```
+
+[Guia de Canvas, PDF e segunda via](Canvas-e-documentos) · [Escolher pacotes](Matriz-de-pacotes-NuGet)
 
 Ao usar papel contínuo, use `ContinuousPageOptions` para controlar altura, pixels e quantidade de operações de desenho. Valide a altura final e a resolução antes de integrar à impressão física.
 
