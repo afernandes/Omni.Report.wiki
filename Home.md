@@ -17,6 +17,7 @@
 | Traduzir o Viewer e o Designer ou acrescentar um idioma | [Localização e idiomas](Localizacao) |
 | Conectar dados, agrupar registros ou criar uma matriz | [Fontes de dados](Fontes-de-dados) e [Tablix e paginação](Tablix-e-paginacao) |
 | Configurar uma matriz consolidada ou por loja e conferir as saídas em PDF e XLSX | [Guia prático do PR #316](Matrizes-consolidadas-e-por-mestre) |
+| Salvar no Designer, reabrir no Code First ou trabalhar com Git | [Formato nativo e CLI](Formato-nativo-e-CLI) |
 | Exportar, imprimir ou migrar de SSRS | [Exportação](Exportacao), [Impressão](Impressao) e [Formatos e RDL](Formatos-e-RDL) |
 | Entender a organização do código e contribuir | [Arquitetura](Arquitetura) e [Desenvolvimento e contribuição](Desenvolvimento-e-contribuicao) |
 

@@ -2,12 +2,14 @@
 
 | Formato | Função |
 | --- | --- |
+| `.omnireport` | Pacote padrão dos novos documentos na main a partir do PR #347 |
+| `.omnireport.json` | Definição autocontida para leitura e revisão |
 | `.repx` | Definição OmniReport em XML |
 | `.repjson` | Definição OmniReport em JSON |
 | `.rdl` | Intercâmbio de definição com SSRS e Report Builder, com cobertura por recurso |
 | PDF, XLSX, DOCX, HTML e outros | Saídas para consumo. Para voltar ao Designer, conserve também a definição |
 
-Use REPX ou REPJSON para persistir a definição do OmniReport. Para revisar alterações em Git, prefira o formato que sua equipe conseguir comparar e teste o ciclo salvar e reabrir quando fizer alterações relevantes. O exportador de dados JSON tem finalidade diferente de `RepJsonSerializer`.
+Consulte [Formato nativo e CLI](Formato-nativo-e-CLI) para salvar, converter e versionar. Quem usa o pacote 0.1.1 pode continuar com REPX e REPJSON. O exportador de dados JSON gera uma saída para consumo e não guarda o desenho editável.
 
 ## Importe um RDL e mantenha uma cópia editável
 
@@ -29,6 +31,7 @@ Use `new RdlImporter { StrictMode = true }` para rejeitar uma importação com a
 
 | Aviso | Efeito na exportação permissiva |
 | --- | --- |
+| `RDL_EXTENSIONS` | As extensões do relatório não têm representação na saída RDL da main após o PR #347. |
 | `RDL_DETAIL_SCOPE` | A repetição por registro ou grupo do detalhe vinculado se perde. |
 | `RDL_MATRIX_RELATION` | A fonte de vendas permanece, mas a matriz perde o recorte por loja. |
 | `RDL_FOOTER_SCOPE` | A matriz do rodapé passa para o corpo do relatório. |

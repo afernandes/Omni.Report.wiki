@@ -13,6 +13,7 @@
 - [Expressões, formatação e funções C#](Expressoes-e-formatacao)
 - [Tablix e paginação](Tablix-e-paginacao)
 - [Matrizes consolidadas e por mestre](Matrizes-consolidadas-e-por-mestre)
+- [Formato nativo e CLI](Formato-nativo-e-CLI)
 - [Formatos e RDL](Formatos-e-RDL)
 
 **Integrar ao aplicativo**

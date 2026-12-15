@@ -8,7 +8,7 @@ Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tre
 - [Ajustar cores e gradientes, conferir contraste e substituir cores em grupo](Cores-e-preenchimentos)
 - [Buscar, filtrar e marcar propriedades favoritas](PropertyGrid-e-editores)
 
-Abra `/designer` na aplicação de amostra. Configure o papel, adicione itens pela caixa de ferramentas e ajuste propriedades no painel lateral. Configure as fontes e os campos antes de usar expressões. Use o preview para conferir o efeito de agrupamentos, mesclagens e quebras de página e salve a definição em REPX.
+Abra `/designer` na aplicação de amostra. Configure o papel, adicione itens pela caixa de ferramentas e ajuste propriedades no painel lateral. Configure as fontes e os campos antes de usar expressões. Use o preview para conferir o efeito de agrupamentos, mesclagens e quebras de página e salve a definição. A partir do PR #347, novos relatórios usam [pacotes .omnireport](Formato-nativo-e-CLI). Documentos anteriores conservam o formato ao salvar.
 
 ![Designer do OmniReport com canvas e painel de propriedades](https://raw.githubusercontent.com/afernandes/Omni.Report/main/assets/designer-light.png)
 

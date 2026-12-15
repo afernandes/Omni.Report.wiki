@@ -75,7 +75,7 @@ Consulte [ReportBlueprintTests](https://github.com/afernandes/Omni.Report/blob/8
 
 ## Integrar ao host
 
-Use uma chave estável por espaço de trabalho, por exemplo `<ReportDesigner PreferencesKey="orders" />`. O armazenamento local pertence ao perfil do navegador. Em máquinas compartilhadas, forneça uma chave isolada e implemente `IDesignerPreferencesStore` para associar as preferências ao usuário autenticado. As larguras dos divisores ficam no navegador. As preferências ficam fora do REPX e do REPJSON.
+Use uma chave estável por espaço de trabalho, por exemplo `<ReportDesigner PreferencesKey="orders" />`. O armazenamento local pertence ao perfil do navegador. Em máquinas compartilhadas, forneça uma chave isolada e implemente `IDesignerPreferencesStore` para associar as preferências ao usuário autenticado. As larguras dos divisores ficam no navegador. As preferências ficam fora dos [arquivos de relatório](Formato-nativo-e-CLI).
 
 Sem `IReportStorage`, salvar baixa o arquivo. Com o serviço registrado, a biblioteca lista e abre documentos do host. Implemente autorização de leitura e gravação por usuário. Trate o nome como chave lógica. Quando `createOnly` for verdadeiro, rejeite colisões atomicamente. Salvar como cria uma nova entrada. Baixar uma cópia permite obter o arquivo localmente sem trocar a associação. Uma falha ao salvar mantém a indicação de alterações pendentes.
 
