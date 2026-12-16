@@ -1,3 +1,5 @@
+Para editar células, configurar uma matriz por loja e testar uma amostra, siga o [tutorial do editor visual do Tablix](Editor-visual-do-Tablix).
+
 ## Tabela plana ou matriz?
 
 | Forma | Uso |

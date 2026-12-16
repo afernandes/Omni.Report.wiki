@@ -2,6 +2,7 @@
 
 Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tree/8d0c4e9e697101120674e82a1f61e8be8cc70716). A versão 0.1.1 é anterior a esta entrega.
 
+- [Editar tabelas e matrizes, formatar células e copiar intervalos](Editor-visual-do-Tablix)
 - [Criar uma matriz pelo assistente, organizar a tela e analisar problemas](Designer-espaco-de-trabalho)
 - [Editar por toque, ajustar o zoom e usar a prévia](Designer-movel)
 - [Testar uma fonte na seleção e editar família, tamanho e estilo](Fontes-e-tipografia)

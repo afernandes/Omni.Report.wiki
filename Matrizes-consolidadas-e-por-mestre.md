@@ -1,3 +1,5 @@
+Para editar células, configurar uma matriz por loja e testar uma amostra, siga o [tutorial do editor visual do Tablix](Editor-visual-do-Tablix).
+
 Esta página acompanha o [PR #316](https://github.com/afernandes/Omni.Report/pull/316), na [revisão dos exemplos](https://github.com/afernandes/Omni.Report/tree/253ffa0e3e90acd6169b09247761b783194185d5). A versão publicada [v0.1.1](https://github.com/afernandes/Omni.Report/releases/tag/v0.1.1) é anterior a essas mudanças.
 
 ## Escolha quais registros alimentam a matriz
