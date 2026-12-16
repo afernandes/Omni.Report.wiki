@@ -66,6 +66,8 @@ O medidor de largura média é suficiente para as caixas fixas do exemplo. Quand
 
 ## 3. Reabrir em outro processo e exportar
 
+Para fazer isso na interface, siga o [tutorial do CanvasViewer](Documento-repdoc). Selecione **Abrir .repdoc** e escolha o arquivo criado na etapa anterior.
+
 Instale `AndersonN.Omni.Report.Output.Pdf`. Coloque `inventory.repdoc` no diretório de execução ou ajuste o caminho. O resultado esperado é um PDF com os dois títulos, um por página.
 
 ```csharp
