@@ -1,4 +1,4 @@
-> Este guia acompanha o [PR #359](https://github.com/afernandes/Omni.Report/pull/359) na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/faeb155978650690024328aba495c5b3558893af). Use o SDK .NET 10 e os projetos dessa revisão. O pacote NuGet 0.1.1 é anterior ao Rich Text.
+> Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/3a93ec850e88674fce0429a53798530314c123ec). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
 
 ## Preparar um console com .NET 10
 
@@ -49,7 +49,7 @@ new SkiaPdfExporter().ExportToFile(document, "orders.pdf");
 
 Confira **Maya Chen paid R$ 139,90**. Experimente alterar o total para `80m`. A expressão de cor será reavaliada. Para repetir a banda com vários clientes, dê a cada marcador um identificador exclusivo ou remova o marcador do exemplo.
 
-A largura e a altura estão em milímetros. `ElementCanGrow()` permite crescer além da altura inicial e `ElementCanBreak()` permite continuar uma caixa longa na página seguinte. O [contrato completo](https://github.com/afernandes/Omni.Report/blob/faeb155978650690024328aba495c5b3558893af/samples/Reporting.Samples.CodeFirst/Reports/Sample33_RichContract.cs) inclui recuo, espaçamento, numeração e retorno ao início.
+A largura e a altura estão em milímetros. `ElementCanGrow()` permite crescer além da altura inicial e `ElementCanBreak()` permite continuar uma caixa longa na página seguinte. O [contrato completo](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.CodeFirst/Reports/Sample33_RichContract.cs) inclui recuo, espaçamento, numeração e retorno ao início.
 
 ## Canvas Low Level · Medir, desenhar e reabrir
 
@@ -85,7 +85,7 @@ Confira **Order #1041** e **Paid** em `receipt.pdf`. O PDF é produzido a partir
 
 ## Tablix · Abrir o pedido da linha
 
-O [exemplo 34](https://github.com/afernandes/Omni.Report/blob/faeb155978650690024328aba495c5b3558893af/samples/Reporting.Samples.CodeFirst/Reports/Sample34_RichTablix.cs) usa o trecho abaixo como conteúdo da célula de detalhe. O parâmetro `Id` recebe o valor de `Fields.Id` da linha em que o usuário clicou.
+O [exemplo 34](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.CodeFirst/Reports/Sample34_RichTablix.cs) usa o trecho abaixo como conteúdo da célula de detalhe. O parâmetro `Id` recebe o valor de `Fields.Id` da linha em que o usuário clicou.
 
 ```csharp
 new FormattedTextBuilder()
@@ -95,7 +95,7 @@ new FormattedTextBuilder()
     .Build()
 ```
 
-Na [página Blazor](https://github.com/afernandes/Omni.Report/blob/faeb155978650690024328aba495c5b3558893af/samples/Reporting.Samples.BlazorServer/Components/Pages/RichTextPage.razor), o Viewer recebe `OpenDetailAsync="RichTextPreview.OpenAsync"`. O Designer pode receber o mesmo callback. O [host de demonstração](https://github.com/afernandes/Omni.Report/blob/faeb155978650690024328aba495c5b3558893af/samples/Reporting.Samples.BlazorServer/Components/Pages/RichTextPreview.cs) reconhece o destino, verifica o identificador e prepara o recibo. Em produção, valide a permissão para o registro e respeite o cancelamento. O Viewer assume o descarte do documento de detalhe retornado.
+Na [página Blazor](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.BlazorServer/Components/Pages/RichTextPage.razor), o Viewer recebe `OpenDetailAsync="RichTextPreview.OpenAsync"`. O Designer pode receber o mesmo callback. O [host de demonstração](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.BlazorServer/Components/Pages/RichTextPreview.cs) reconhece o destino, verifica o identificador e prepara o recibo. Em produção, valide a permissão para o registro e respeite o cancelamento. O Viewer assume o descarte do documento de detalhe retornado.
 
 ## Medição no Designer
 

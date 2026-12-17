@@ -1,6 +1,6 @@
 ## Ler um relatório no Blazor
 
-> Este tutorial acompanha a [P1.2, PR #358](https://github.com/afernandes/Omni.Report/pull/358) na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/7e3a513ad9ca914cf35ab396504f4c9058deae64). Use o SDK .NET 10 e execute os comandos na raiz do repositório. A versão publicada 0.1.1 é anterior a estes recursos.
+> Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/3a93ec850e88674fce0429a53798530314c123ec). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
 
 Use o **ReportViewer** para consultar um documento paginado. Se você já tem um arquivo salvo, comece pelo [tutorial do CanvasViewer e do .repdoc](Documento-repdoc).
 
@@ -25,7 +25,7 @@ Abra a lupa na barra do leitor. Com o foco na página, use **Ctrl+F** ou **Cmd+F
 3. Com o foco no campo, **Enter** avança e **Shift+Enter** volta. Também é possível clicar nas setas ou diretamente em um trecho. Em painéis de até 680 px, tocar no resultado recolhe a lista. Toque novamente na lupa para consultá-la.
 4. **Voltar à página 1** fecha a busca e restaura a página e a rolagem de origem. **Esc** ou o botão de fechar mantém a página atual. O zoom escolhido permanece ativo.
 
-Na prévia do Designer, abra o exemplo 20 e procure `R$ 88,00` com a cultura pt-BR. Alterne entre SVG e PNG. Em relatórios com várias páginas, use a guia [Páginas](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/docs/miniaturas-reportviewer.md) para navegar visualmente. Use **Ir para a origem** para localizar um elemento no layout.
+Na prévia do Designer, abra o exemplo 20 e procure `R$ 88,00` com a cultura pt-BR. Alterne entre SVG e PNG. Em relatórios com várias páginas, use a guia [Páginas](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/miniaturas-reportviewer.md) para navegar visualmente. Use **Ir para a origem** para localizar um elemento no layout.
 
 Use **Palavras inteiras** para localizar um código exato e **Diferenciar maiúsculas** quando a caixa fizer diferença. **Parar** mantém os resultados já encontrados. Se o total terminar em `+`, use **Continuar com os próximos resultados** para acessar o lote seguinte. Cada lote reúne até 1.000 ocorrências.
 
@@ -53,7 +53,7 @@ Execute o projeto `Reporting.Samples.BlazorServer` e escolha **31 · Store direc
 
 No Designer, selecione o texto do cabeçalho do grupo e preencha **Mapa do documento** (`DocumentMapLabel`) com um rótulo ou uma expressão de modelo, por exemplo `{Fields.Region}`. Repita nos cabeçalhos dos grupos internos. O mapa usa a ordem dos grupos do relatório. Um marcador (`Bookmark`) também serve como destino quando não existe rótulo.
 
-No Code First, use os mesmos atributos nos elementos da banda. O trecho abaixo faz parte do [exemplo completo](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/samples/Reporting.Samples.CodeFirst/Reports/Sample31_StoreDirectory.cs).
+No Code First, use os mesmos atributos nos elementos da banda. O trecho abaixo faz parte do [exemplo completo](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.CodeFirst/Reports/Sample31_StoreDirectory.cs).
 
 ```csharp
 .Group("Region", "Fields.Region", g => g.RepeatHeader()
@@ -73,7 +73,7 @@ No Code First, use os mesmos atributos nos elementos da banda. O trecho abaixo f
 
 ## 3. Escolher uma página pela miniatura
 
-Em relatórios com mais de uma página, abra **Miniaturas** na barra do Viewer ou escolha **Páginas** no painel de navegação. A guia compartilha o espaço com [Buscar](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/docs/pesquisa-reportviewer.md) e [Seções](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/docs/mapa-secoes-reportviewer.md). A página atual aparece destacada.
+Em relatórios com mais de uma página, abra **Miniaturas** na barra do Viewer ou escolha **Páginas** no painel de navegação. A guia compartilha o espaço com [Buscar](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/pesquisa-reportviewer.md) e [Seções](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/mapa-secoes-reportviewer.md). A página atual aparece destacada.
 
 1. Execute `dotnet run --project samples/Reporting.Samples.BlazorServer` e abra **22 · Dispatch register (1,000 pages)** em `/report/dispatch-register/large`. A versão original de 100 páginas permanece disponível.
 2. Abra **Páginas** e arraste a barra de rolagem até a página 900. O documento principal permanece na página atual enquanto você percorre a lista.
@@ -83,21 +83,21 @@ Em relatórios com mais de uma página, abra **Miniaturas** na barra do Viewer o
 
 ![Página 900 selecionada em um documento de mil páginas](https://raw.githubusercontent.com/wiki/afernandes/Omni.Report/arquivos/viewer-358/paginas.png)
 
-O Viewer gera as miniaturas visíveis sob demanda e as mantém em um cache separado das páginas de leitura. Consulte os [limites de cache e critérios de descarte](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/docs/miniaturas-reportviewer.md).
+O Viewer gera as miniaturas visíveis sob demanda e as mantém em um cache separado das páginas de leitura. Consulte os [limites de cache e critérios de descarte](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/miniaturas-reportviewer.md).
 
 ## 4. Integrar ao aplicativo
 
-1. Referencie `Reporting.Viewer.Blazor`. Em [Program.cs](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/samples/Reporting.Samples.CanvasViewer/Program.cs), importe `Reporting.Viewer.Blazor` e registre `builder.Services.AddOmniReportViewer()` antes de construir o aplicativo. Habilite os componentes interativos e `MapStaticAssets()`.
-2. Siga o [App.razor do CanvasViewer](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/samples/Reporting.Samples.CanvasViewer/Components/App.razor) para carregar a folha de estilos isolados do seu aplicativo e `_content/Reporting.Viewer.Blazor/reporting-viewer.js` uma única vez. Use o modo interativo e reserve altura para a área de leitura.
+1. Referencie `Reporting.Viewer.Blazor`. Em [Program.cs](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.CanvasViewer/Program.cs), importe `Reporting.Viewer.Blazor` e registre `builder.Services.AddOmniReportViewer()` antes de construir o aplicativo. Habilite os componentes interativos e `MapStaticAssets()`.
+2. Siga o [App.razor do CanvasViewer](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.CanvasViewer/Components/App.razor) para carregar a folha de estilos isolados do seu aplicativo e `_content/Reporting.Viewer.Blazor/reporting-viewer.js` uma única vez. Use o modo interativo e reserve altura para a área de leitura.
 3. Escolha a entrada conforme a origem do documento.
 
 | Entrada | Quando usar |
 |---|---|
 | `Report` | Já existe um `RenderedReport` criado pelo Canvas ou carregado de um arquivo |
-| `PreparedReport` | O motor preparou o documento e o leitor solicitará as páginas durante a navegação |
+| `PreparedReport` | Aceita `IPreparedPageSource`, incluindo um documento gerado pelo paginador ou um [REPDOC v3 aberto por índice](Documento-repdoc). O host mantém a fonte aberta. |
 | `Source` | A aplicação precisa obter parâmetros antes de preparar o relatório. Veja [valores iniciais, parâmetros fixos e listas em cascata](Parametros-de-relatorio) |
 
-Na [página do exemplo 22](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/samples/Reporting.Samples.BlazorServer/Components/Pages/DispatchRegisterPage.razor), `_document` está disponível depois da preparação. Para abrir com a largura ajustada ao painel, use o trecho abaixo dentro da condição que verifica se o documento foi carregado.
+Na [página do exemplo 22](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.BlazorServer/Components/Pages/DispatchRegisterPage.razor), `_document` está disponível depois da preparação. Para abrir com a largura ajustada ao painel, use o trecho abaixo dentro da condição que verifica se o documento foi carregado.
 
 ```razor
 @using Reporting.Viewer.Blazor
@@ -109,7 +109,7 @@ Na [página do exemplo 22](https://github.com/afernandes/Omni.Report/blob/7e3a51
               })" />
 ```
 
-`FitPage` enquadra a página inteira. `Manual` usa o percentual escolhido. Se `Report` e `PreparedReport` forem informados juntos, o preparado tem prioridade. Mantenha-o vivo durante o uso e descarte-o ao terminar, como no [ciclo de vida do exemplo](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/samples/Reporting.Samples.BlazorServer/Components/Pages/DispatchRegisterPage.razor.cs).
+`FitPage` enquadra a página inteira. `Manual` usa o percentual escolhido. Se `Report` e `PreparedReport` forem informados juntos, o preparado tem prioridade. Mantenha-o vivo durante o uso e descarte-o ao terminar, como no [ciclo de vida do exemplo](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/samples/Reporting.Samples.BlazorServer/Components/Pages/DispatchRegisterPage.razor.cs).
 
 ## 5. Configurar a interface e as saídas
 
@@ -122,12 +122,15 @@ Na [página do exemplo 22](https://github.com/afernandes/Omni.Report/blob/7e3a51
 | `InitialZoomPercent` e `ZoomPresets` | Zoom inicial e passos do seletor |
 | `ShowToolbar` e `ShowPageSelector` | Controles exibidos na interface |
 | `ShowExport` e `ShowPrint` | Botões disponíveis conforme a configuração |
+| `ShowOutputPageSelector` | Ative para escolher todas as páginas, a atual ou um intervalo de impressão e exportação. Desativado por padrão. |
 | `OnExported` | Integração do aplicativo com a exportação concluída |
 | `Printer`, `PrintOptions` e `OnPrintRequestedWithoutDriver` | Seleção de driver, opções e fluxo alternativo de impressão |
 
+Para um pacote aberto com `RenderedReportFile.OpenPackage`, use `PreparedReport`. A busca percorre lotes, o mapa lê o índice de seções e as miniaturas usam o cache visual próprio. O [tutorial completo](Documento-repdoc) inclui um componente com descarte e um teste de 100 mil registros.
+
 PDF e XLSX usam a seleção materializada. O botão de exportação XLSX depende do exportador registrado pelo host. Para impressão, veja a precedência entre driver, callback e diálogo em [Impressão](Impressao).
 
-[Opções do componente](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/src/Blazor/Reporting.Viewer.Blazor/ReportViewerOptions.cs) · [Pesquisa via C#](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/docs/pesquisa-reportviewer.md) · [Localização e idiomas](Localizacao) · [Abrir um .repdoc](Documento-repdoc)
+[Opções do componente](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/src/Blazor/Reporting.Viewer.Blazor/ReportViewerOptions.cs) · [Pesquisa via C#](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/pesquisa-reportviewer.md) · [Localização e idiomas](Localizacao) · [Abrir um .repdoc](Documento-repdoc)
 
 
 ## Texto formatado na P1.3

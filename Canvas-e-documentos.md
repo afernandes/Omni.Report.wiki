@@ -2,7 +2,7 @@
 
 Se você precisa apenas do arquivo PDF, o caminho mais curto é desenhar em `SkiaPdfRenderingContext`. Se precisa enviar o mesmo resultado a vários destinos ou reimprimir em outra execução, grave as páginas com `RecordingRenderingContext`.
 
-Estes exemplos usam a versão de desenvolvimento da R10 e o SDK .NET 10. A [matriz de pacotes](Matriz-de-pacotes-NuGet) mostra como preparar o feed local. Cada trecho é um `Program.cs` completo de console com usings implícitos.
+> Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/3a93ec850e88674fce0429a53798530314c123ec). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
 
 ## 1. Gerar um PDF direto
 
@@ -112,12 +112,12 @@ Para uma impressora física, escolha a fila correta e omita `OutputFile`. Para E
 |---|---|
 | Editar layout, bandas, expressões e parâmetros | [Definição .omnireport](Formato-nativo-e-CLI) |
 | Processar um relatório grande e ler páginas sob demanda durante a execução | `PreparedReport`, com descarte pelo proprietário |
-| Guardar o resultado para reprodução futura | `RenderedReportFile.Save` e `Load` com `.repdoc` |
+| Guardar o resultado para reprodução futura | `RenderedReportFile.Save` e `OpenPackage` com `.repdoc` |
 | Enviar um documento final ao destinatário | PDF |
 
-O `.repdoc` v1 é um JSON UTF-8 com operações de desenho e dados da saída. O leitor carrega o arquivo em memória e aceita até 32 MiB por padrão. O argumento `maxBytes` limita o tamanho da entrada. Fórmulas explícitas de planilha são rejeitadas. O formato não inclui criptografia, assinatura ou fontes incorporadas. Restrinja o acesso às cópias e valide a origem dos arquivos.
+O [REPDOC v3](Documento-repdoc) reúne páginas JSON independentes em um pacote ZIP. `Load` materializa o documento inteiro. Use `OpenPackage` para ler por posição. Os limites padrão são 32 MiB de arquivo, 256 MiB expandidos e 32 MiB para materialização integral. O arquivo contém os dados impressos. Restrinja o acesso e mantenha as fontes instaladas no destino.
 
-[Contrato .repdoc v1](https://github.com/afernandes/Omni.Report/blob/c04a2e31a8a3e307aa772b7086220166e35b5b15/docs/plano-documento-canvas.md) · [Arquitetura modular](Arquitetura) · [Matriz NuGet](Matriz-de-pacotes-NuGet)
+[Contrato REPDOC v3](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/plano-documento-canvas.md) · [Arquitetura modular](Arquitetura) · [Matriz NuGet](Matriz-de-pacotes-NuGet)
 
 
 ## Texto formatado na P1.3

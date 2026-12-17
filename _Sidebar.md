@@ -38,7 +38,7 @@
 - [Personalizar ícones SVG nos dois templates](Icones-SVG-de-componentes)
 - [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)
 - [ReportViewer](ReportViewer)
-- [CanvasViewer e formato .repdoc](Documento-repdoc)
+- [REPDOC v3 e CanvasViewer](Documento-repdoc)
 - [Localização e idiomas](Localizacao)
 - [Hospedagem e DI](Hospedagem-e-DI)
 - [Exportação](Exportacao)
