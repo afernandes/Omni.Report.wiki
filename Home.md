@@ -12,6 +12,7 @@
 | Reabrir, pesquisar, imprimir ou exportar uma segunda via | [Tutorial do .repdoc](Documento-repdoc) e [ReportViewer](ReportViewer) |
 | Entender o que cada módulo traz para a aplicação | [Arquitetura modular](Arquitetura) |
 | Criar um relatório a partir de um modelo ou editar pelo celular | [Espaço de trabalho](Designer-espaco-de-trabalho) e [Designer móvel](Designer-movel) |
+| Formatar valores, paginar contratos e abrir recibos pelo Tablix | [Rich Text](Rich-Text) · [Designer](Rich-Text-no-Designer) · [Code First e Canvas](Rich-Text-em-CSharp) |
 | Escolher fontes, registrar TTF ou OTF e conferir o PDF | [Fontes e tipografia](Fontes-e-tipografia) |
 | Configurar cores, gradientes e temas por empresa | [Cores e preenchimentos](Cores-e-preenchimentos) |
 | Desenhar um relatório e exibi-lo no Blazor | [Designer visual](Designer-visual) e [ReportViewer](ReportViewer) |

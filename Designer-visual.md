@@ -53,3 +53,8 @@ Para exibir os controles em outro idioma ou personalizar uma tradução do aplic
 - [Grade de propriedades e editores personalizados](PropertyGrid-e-editores)
 - [Selo de vencimento no Designer e no Code First](Selo-de-vencimento)
 - [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)
+
+
+## Texto formatado na P1.3
+
+[Editar texto formatado](Rich-Text-no-Designer) para combinar campos, estilos, expressões e ações na mesma caixa.

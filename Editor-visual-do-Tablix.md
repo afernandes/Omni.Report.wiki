@@ -275,3 +275,8 @@ Console.WriteLine(pages.Pages.Count);
 Viewer e PDF usam a mesma geometria paginada. O XLSX preserva o texto e os valores, a fonte, as cores sólidas, o alinhamento e as bordas por lado. A exportação usa a posição da célula antes do espaçamento interno para localizar a coluna. As mesclagens são limitadas ao fragmento da página e a áreas sem outros valores. O Excel usa espessuras discretas e recuo horizontal aproximado. Se uma borda mesclada contiver segmentos diferentes, a planilha usa o segmento mais forte para o lado inteiro. Gradientes e espaçamentos verticais não têm reprodução exata na planilha.
 
 Continue em [Tablix e paginação](Tablix-e-paginacao), [matrizes consolidadas e por mestre](Matrizes-consolidadas-e-por-mestre), [expressões](Expressoes-e-formatacao) ou [Designer visual](Designer-visual).
+
+
+## Texto formatado na P1.3
+
+[Exemplo 34 de Rich Text](Rich-Text) com cor condicional e navegação por registro.

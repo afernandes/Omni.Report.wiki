@@ -2,6 +2,8 @@
 
 > Este tutorial acompanha a [P1.2, PR #358](https://github.com/afernandes/Omni.Report/pull/358) na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/7e3a513ad9ca914cf35ab396504f4c9058deae64). Use o SDK .NET 10 e execute os comandos na raiz do repositório. A versão publicada 0.1.1 é anterior a estes recursos.
 
+> **Atualização da P1.3** — O [texto formatado](Rich-Text-saidas) usa REPDOC v2 quando há linhas compostas. O leitor da P1.3 também abre os documentos v1 deste tutorial.
+
 Use `.repdoc` quando precisar reproduzir uma venda ou uma nota exatamente com os dados da emissão. As páginas físicas já contêm os textos, as posições e as instruções gráficas. O leitor reproduz essas instruções sem chamar a rotina de desenho original, consultar o banco ou executar scripts.
 
 | Objetivo | Formato |

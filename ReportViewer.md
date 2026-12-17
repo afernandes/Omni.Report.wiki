@@ -128,3 +128,8 @@ Na [página do exemplo 22](https://github.com/afernandes/Omni.Report/blob/7e3a51
 PDF e XLSX usam a seleção materializada. O botão de exportação XLSX depende do exportador registrado pelo host. Para impressão, veja a precedência entre driver, callback e diálogo em [Impressão](Impressao).
 
 [Opções do componente](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/src/Blazor/Reporting.Viewer.Blazor/ReportViewerOptions.cs) · [Pesquisa via C#](https://github.com/afernandes/Omni.Report/blob/7e3a513ad9ca914cf35ab396504f4c9058deae64/docs/pesquisa-reportviewer.md) · [Localização e idiomas](Localizacao) · [Abrir um .repdoc](Documento-repdoc)
+
+
+## Texto formatado na P1.3
+
+[Pesquisar e navegar em texto formatado](Rich-Text-saidas) com os exemplos 32 a 34.

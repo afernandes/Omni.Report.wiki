@@ -118,3 +118,8 @@ Para uma impressora física, escolha a fila correta e omita `OutputFile`. Para E
 O `.repdoc` v1 é um JSON UTF-8 com operações de desenho e dados da saída. O leitor carrega o arquivo em memória e aceita até 32 MiB por padrão. O argumento `maxBytes` limita o tamanho da entrada. Fórmulas explícitas de planilha são rejeitadas. O formato não inclui criptografia, assinatura ou fontes incorporadas. Restrinja o acesso às cópias e valide a origem dos arquivos.
 
 [Contrato .repdoc v1](https://github.com/afernandes/Omni.Report/blob/c04a2e31a8a3e307aa772b7086220166e35b5b15/docs/plano-documento-canvas.md) · [Arquitetura modular](Arquitetura) · [Matriz NuGet](Matriz-de-pacotes-NuGet)
+
+
+## Texto formatado na P1.3
+
+[Medir e desenhar texto formatado no Canvas](Rich-Text-em-CSharp) e gerar um PDF a partir do documento reaberto.
