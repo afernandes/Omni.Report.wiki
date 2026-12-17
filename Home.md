@@ -7,6 +7,7 @@
 | Você quer… | Abra |
 | --- | --- |
 | Gerar um PDF ou rodar as amostras | [Primeiros passos](Primeiros-passos) |
+| Exportar documentos grandes e controlar o download | [PDF incremental e entrega por fluxo](PDF-incremental) |
 | Escolher as bibliotecas para o seu aplicativo | [Instalação](Instalacao-e-pacotes) · [Matriz NuGet por cenário](Matriz-de-pacotes-NuGet) |
 | Desenhar um comprovante, guardar a segunda via e imprimir | [Canvas e documentos](Canvas-e-documentos) |
 | Reabrir, pesquisar, imprimir ou exportar uma segunda via | [REPDOC v3, da emissão à segunda via](Documento-repdoc) e [ReportViewer](ReportViewer) |

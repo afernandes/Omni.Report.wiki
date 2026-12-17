@@ -11,7 +11,7 @@ O navegador controla o diálogo e a escolha da impressora local do usuário. Par
 
 ## Do Viewer para a impressora
 
-O Viewer usa primeiro seu parâmetro `Printer`, depois um `IReportPrinter` registrado em DI. Na ausência dos dois, chama `OnPrintRequestedWithoutDriver` se configurado. Caso contrário, abre o diálogo no navegador. Para limitar o trabalho, configure `PrintOptions.PageRange`, com numeração a partir de 1. `DocumentName` identifica o documento.
+O Viewer usa primeiro seu parâmetro `Printer`, depois um `IReportPrinter` registrado em DI. Na ausência dos dois, chama `OnPrintRequestedWithoutDriver` se configurado. Caso contrário, abre o diálogo no navegador com o [PDF transferido por fluxo](PDF-incremental). Para limitar o trabalho, configure `PrintOptions.PageRange`, com numeração a partir de 1. `DocumentName` identifica o documento.
 
 `IPageReportPrinter` permite aos drivers compatíveis ler páginas sob demanda de um documento preparado. ESC/POS e Windows Spooler têm essa integração. No Designer, a impressão por navegador usa `AddOmniReportDesignerPrinting()`, com integração nativa opcional conforme o host.
 

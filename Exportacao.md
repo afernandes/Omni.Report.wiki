@@ -17,7 +17,7 @@ Para manter a identidade visual da empresa, [aplique a paleta antes da paginaç�
 
 ## Exportação de documento preparado
 
-O JSON usa `IPageReportExporter` para ler diretamente as páginas preparadas. A faixa é inclusiva e começa em 1. Um exportador sem essa capacidade pode materializar a seleção ao usar as extensões do contrato.
+O [PDF incremental](PDF-incremental) e o JSON usam `IPageReportExporter` para ler diretamente as páginas preparadas. A faixa é inclusiva e começa em 1. Um exportador sem essa capacidade pode materializar a seleção ao usar as extensões do contrato.
 
 ```csharp
 using Reporting.Layout;

@@ -39,6 +39,7 @@
 - [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)
 - [ReportViewer](ReportViewer)
 - [REPDOC v3 e CanvasViewer](Documento-repdoc)
+- [PDF incremental e download próprio](PDF-incremental)
 - [Localização e idiomas](Localizacao)
 - [Hospedagem e DI](Hospedagem-e-DI)
 - [Exportação](Exportacao)
