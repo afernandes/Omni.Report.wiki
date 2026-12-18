@@ -1,20 +1,15 @@
 # Trabalhar com o Designer
 
-Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tree/8d0c4e9e697101120674e82a1f61e8be8cc70716). A versão 0.1.1 é anterior a esta entrega.
+Recursos da [main após o PR #362](https://github.com/afernandes/Omni.Report/tree/8ad24df70ac090ae5543ea736250847249358d34). A versão 0.1.1 é anterior a esta entrega.
 
 [Designer visual](Designer-visual) · [Celular e tablet](Designer-movel) · [Grade de propriedades](PropertyGrid-e-editores)
 
-Este guia acompanha a implementação do [plano de evolução](https://github.com/afernandes/Omni.Report/blob/8d0c4e9e697101120674e82a1f61e8be8cc70716/docs/plano-evolucao-designer.md). A aplicação de demonstração está em [Reporting.Samples.BlazorServer](https://github.com/afernandes/Omni.Report/tree/8d0c4e9e697101120674e82a1f61e8be8cc70716/samples/Reporting.Samples.BlazorServer). Abra a rota `/designer` no host interativo.
+Este guia acompanha a implementação do [plano de evolução](https://github.com/afernandes/Omni.Report/blob/8ad24df70ac090ae5543ea736250847249358d34/docs/plano-evolucao-designer.md). A aplicação de demonstração está em [Reporting.Samples.BlazorServer](https://github.com/afernandes/Omni.Report/tree/8ad24df70ac090ae5543ea736250847249358d34/samples/Reporting.Samples.BlazorServer). Abra a rota `/designer` no host interativo.
 
-## Criar uma matriz a partir de uma fonte
+## Criar um relatório
 
-1. Abra o exemplo de vendas por loja. Confira os nomes dos campos em **Dados**.
-2. Escolha **Novo** e o modelo **Matriz**. Selecione a fonte de vendas e os campos de loja, mês e receita.
-3. Use loja nas linhas e mês nas colunas. Escolha receita como medida e soma como agregação. Para contar registros, selecione contagem.
-4. Ajuste papel, orientação e cor. Confira a prévia antes de criar. Volte para corrigir a configuração ou cancele para manter o documento original.
-5. Crie o relatório. A nova guia contém um Tablix editável. Selecione-o para alterar agrupamentos, subtotais e medidas na barra contextual. Compare os totais com a fonte na prévia.
-
-O assistente também oferece relatório em branco, tabular, agrupado, etiquetas, mestre/detalhe, térmico de 80 mm e fatura. A galeria usa as fontes disponíveis no host e no documento. Para mestre/detalhe, declare a relação entre as chaves das duas fontes. No exemplo de lojas, a relação `StoreSales` deve mostrar duas vendas para Central, uma para North e nenhuma para West. Em etiquetas, confirme altura, colunas e espaçamento antes de posicionar os componentes.
+- [Escolher o modelo, configurar os dados e conferir a prévia](Assistentes-de-relatorios). O exemplo 23 permite comparar uma matriz consolidada com matrizes por loja. O assistente também oferece formulários vazios, listas tabulares e agrupadas, mestre e detalhe, etiquetas, comprovantes de 58 ou 80 mm e faturas.
+- [Adicionar modelos externos no Designer e no Code First](Modelos-personalizados). O exemplo inclui um formulário A5 de compras e um gerador de vendas com opções próprias.
 
 ## Organizar o espaço
 
@@ -71,7 +66,7 @@ foreach (var issue in new ReportAnalyzer().Analyze(report))
 }
 ```
 
-Consulte [ReportBlueprintTests](https://github.com/afernandes/Omni.Report/blob/8d0c4e9e697101120674e82a1f61e8be8cc70716/tests/Blazor/Reporting.Designer.Blazor.Tests/ReportBlueprintTests.cs) para os oito modelos, os esquemas mestre/detalhe, a configuração de etiquetas, a reabertura em REPX e REPJSON e a geração de PDF.
+Consulte [ReportBlueprintTests](https://github.com/afernandes/Omni.Report/blob/8ad24df70ac090ae5543ea736250847249358d34/tests/Blazor/Reporting.Designer.Blazor.Tests/ReportBlueprintTests.cs) para os oito modelos, os esquemas mestre/detalhe, a configuração de etiquetas, a reabertura em `.omnireport` e `.omnireport.json` e a geração de PDF.
 
 ## Integrar ao host
 
@@ -79,7 +74,7 @@ Use uma chave estável por espaço de trabalho, por exemplo `<ReportDesigner Pre
 
 Sem `IReportStorage`, salvar baixa o arquivo. Com o serviço registrado, a biblioteca lista e abre documentos do host. Implemente autorização de leitura e gravação por usuário. Trate o nome como chave lógica. Quando `createOnly` for verdadeiro, rejeite colisões atomicamente. Salvar como cria uma nova entrada. Baixar uma cópia permite obter o arquivo localmente sem trocar a associação. Uma falha ao salvar mantém a indicação de alterações pendentes.
 
-As extensões são escolhidas pela aplicação. O arquivo do relatório não registra tipos executáveis. O exemplo [DeliveryWindowEditorExtensions](https://github.com/afernandes/Omni.Report/blob/8d0c4e9e697101120674e82a1f61e8be8cc70716/samples/Reporting.Samples.PropertyEditors/DeliveryWindowEditorExtensions.cs) reúne os registros. Para experimentá-lo, referencie o projeto de exemplo e chame uma vez na configuração do host.
+As extensões são escolhidas pela aplicação. O arquivo do relatório não registra tipos executáveis. O exemplo [DeliveryWindowEditorExtensions](https://github.com/afernandes/Omni.Report/blob/8ad24df70ac090ae5543ea736250847249358d34/samples/Reporting.Samples.PropertyEditors/DeliveryWindowEditorExtensions.cs) reúne os registros. Para experimentá-lo, referencie o projeto de exemplo e chame uma vez na configuração do host.
 
 ```csharp
 using Reporting.Samples.PropertyEditors;
@@ -99,4 +94,4 @@ builder.Services.AddDeliveryWindowEditors();
 | `IReportStorage` | Listar, ler e salvar documentos |
 | `IDesignerPreferencesStore` | Ler e persistir preferências por chave |
 
-O [comando do selo de vencimento](https://github.com/afernandes/Omni.Report/blob/8d0c4e9e697101120674e82a1f61e8be8cc70716/samples/Reporting.Samples.PropertyEditors/ExpiryBadgeAction.cs) implementa os dois primeiros contratos. Selecione apenas o selo, alterne a legenda e desfaça. A ação respeita expressões existentes. Serviços que guardam estado de usuário devem ter escopo compatível com a sessão. Reserve registros singleton para serviços sem estado compartilhado de edição.
+O [comando do selo de vencimento](https://github.com/afernandes/Omni.Report/blob/8ad24df70ac090ae5543ea736250847249358d34/samples/Reporting.Samples.PropertyEditors/ExpiryBadgeAction.cs) implementa os dois primeiros contratos. Selecione apenas o selo, alterne a legenda e desfaça. A ação respeita expressões existentes. Serviços que guardam estado de usuário devem ter escopo compatível com a sessão. Reserve registros singleton para serviços sem estado compartilhado de edição.

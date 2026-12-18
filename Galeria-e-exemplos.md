@@ -1,5 +1,7 @@
 ## Casos para explorar
 
+Em `/designer`, use **23 · Sales by store** para acompanhar os [assistentes de criação](Assistentes-de-relatorios) e os [pedidos personalizados](Modelos-personalizados). Use **100k · Amostragem** para comparar uma fonte com 100 mil registros e outra vazia.
+
 | Caso | O que observar |
 | --- | --- |
 | 01 · Vendas por cliente | Bandas de grupo, valores formatados e totalização |

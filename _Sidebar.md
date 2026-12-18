@@ -27,6 +27,8 @@
 
 - [Parâmetros de relatório](Parametros-de-relatorio)
 - [Designer visual](Designer-visual)
+  - [Assistentes de criação](Assistentes-de-relatorios)
+  - [Modelos personalizados](Modelos-personalizados)
 - [Fontes e tipografia](Fontes-e-tipografia)
 - [Cores e preenchimentos](Cores-e-preenchimentos)
 - [Modelos, comandos e prévia](Designer-espaco-de-trabalho)

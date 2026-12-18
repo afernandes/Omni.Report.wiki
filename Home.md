@@ -12,7 +12,9 @@
 | Desenhar um comprovante, guardar a segunda via e imprimir | [Canvas e documentos](Canvas-e-documentos) |
 | Reabrir, pesquisar, imprimir ou exportar uma segunda via | [REPDOC v3, da emissão à segunda via](Documento-repdoc) e [ReportViewer](ReportViewer) |
 | Entender o que cada módulo traz para a aplicação | [Arquitetura modular](Arquitetura) |
-| Criar um relatório a partir de um modelo ou editar pelo celular | [Espaço de trabalho](Designer-espaco-de-trabalho) e [Designer móvel](Designer-movel) |
+| Montar listas, matrizes, etiquetas, comprovantes e faturas | [Assistentes de criação de relatórios](Assistentes-de-relatorios) |
+| Adicionar modelos da aplicação e geradores C# à galeria | [Modelos e assistentes personalizados](Modelos-personalizados) |
+| Organizar o Designer ou editar pelo celular | [Espaço de trabalho](Designer-espaco-de-trabalho) e [Designer móvel](Designer-movel) |
 | Formatar valores, paginar contratos e abrir recibos pelo Tablix | [Rich Text](Rich-Text) · [Designer](Rich-Text-no-Designer) · [Code First e Canvas](Rich-Text-em-CSharp) |
 | Escolher fontes, registrar TTF ou OTF e conferir o PDF | [Fontes e tipografia](Fontes-e-tipografia) |
 | Configurar cores, gradientes e temas por empresa | [Cores e preenchimentos](Cores-e-preenchimentos) |
