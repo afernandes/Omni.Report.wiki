@@ -1,3 +1,38 @@
+# Integrar dados ao OmniReport
+
+Exemplos para .NET 10 na [revisão da P1.5](https://github.com/afernandes/Omni.Report/tree/fcc1757b63dab26a0a46b7b674de63e752de3850) ([PR #363](https://github.com/afernandes/Omni.Report/pull/363)). As APIs do catálogo são posteriores à versão 0.1.1. Para reproduzir os exemplos, use os projetos dessa revisão.
+
+## Escolha o caminho
+
+| O que você quer fazer | Tutorial e exemplo |
+| --- | --- |
+| Registrar dados do sistema ou ler uma coleção JSON | [Catálogo por escopo e pedidos](Catalogo-e-JSON) |
+| Ler um arquivo delimitado sem perder códigos com zeros e decimais | [Produtos em CSV](Importar-CSV) |
+| Selecionar elementos repetidos, atributos e namespaces | [Itens de uma NF-e](Importar-XML-e-NFe) |
+| Chamar uma API com parâmetros de rota, consulta e cabeçalho | [GET com respostas JSON e XML](Servicos-HTTP) |
+| Oferecer uma fonte de domínio no assistente | [Provedor de estoque](Provedor-de-dados-personalizado) |
+
+## Primeiro teste no navegador
+
+Na raiz do repositório, execute `dotnet run --project samples/Reporting.Samples.BlazorServer --launch-profile http`. Abra `/designer` no endereço indicado, escolha **Arquivo → Novo → Tabular** e adicione uma fonte. Para experimentar no relatório atual, use **Dados → Adicionar fonte de dados**.
+
+Escolha **Sales**, leia os campos e carregue a amostra. Selecione `Product` e `Amount`, aplique e confira a prévia. A execução deve mostrar Tea e Coffee. Veja também os [assistentes de criação](Assistentes-de-relatorios).
+
+## O que acontece ao salvar
+
+- **Recurso cadastrado**. O relatório guarda o vínculo e os campos. Quando o aplicativo reabre o relatório, o catálogo autoriza e fornece dados atuais.
+- **Amostra local de um recurso**. O arquivo serve para conferir o esquema sem consultar o servidor. A execução continua usando o recurso cadastrado.
+- **Arquivo ou texto avulso**. O relatório guarda o esquema. Na execução, o sistema precisa fornecer a fonte correspondente pelo nome.
+
+## Diagnóstico rápido
+
+| Sintoma | O que conferir |
+| --- | --- |
+| O recurso não aparece | Confira o registro por escopo e as permissões `List` e `Configure`. |
+| Há campos, mas a grade está vazia | Clique em **Carregar amostra** quando houver inspeção separada. Confira `Sample` e o seletor da coleção. |
+| A prévia funcionou, mas a execução falhou | Confirme o catálogo e a autorização `Execute` no processo que abriu o relatório. Verifique também o mapeamento de parâmetros. |
+| O total da prévia é menor que o esperado | A amostra é parcial. Com os limites padrão, o assistente consome até 50 linhas por recurso vinculado. Confira os totais com uma execução integral autorizada. |
+
 ## Do dado ao campo
 
 O paginador procura fontes nomeadas em `DataSourceRegistry`. Os registros expõem valores por nome e o relatório os usa em expressões como `Fields.Total`. Use os mesmos nomes no esquema da definição, no registro de fontes e nas propriedades de vinculação de tabelas, bandas e sub-relatórios.

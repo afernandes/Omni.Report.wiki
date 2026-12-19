@@ -35,6 +35,7 @@ Os nomes na segunda coluna são os sufixos de `AndersonN.Omni.Report.`. Por exem
 | Exibir relatório em Blazor | `Viewer.Blazor` | Inclui Layout, PDF e SVG. Para XLSX ou um driver específico, adicione o adaptador necessário |
 | Editar e visualizar no navegador | `Designer.Blazor` | Inclui Viewer. Acrescente `Designer.Blazor.DataConnect` para as conexões do Designer |
 | Compor serviços no ASP.NET Core | `Hosting.AspNetCore` | Adicione somente os exportadores desejados. Consulte [Hospedagem e DI](Hospedagem-e-DI) |
+| Importar arquivos delimitados no código da P1.5 | `DataSources.Csv` | [Tutorial de CSV](Importar-CSV). Disponível no código da P1.5, posterior à versão 0.1.1. |
 | Carregar dados externos | `DataSources.Sqlite`, `DataSources.PostgreSql`, `DataSources.SqlServer`, `DataSources.MySql`, `DataSources.AdoNet`, `DataSources.Json`, `DataSources.Xml`, `DataSources.WebService` ou `DataSources.FileSystem` | Escolha o provedor conforme a origem. [Fontes de dados](Fontes-de-dados) |
 | Criar componentes próprios | `Templates` para o `dotnet new` | O projeto gerado referencia CodeFirst na versão do pacote de templates. [Tutorial](Template-de-biblioteca-de-componentes) |
 

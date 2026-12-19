@@ -18,7 +18,7 @@ dotnet run --project samples/Reporting.Samples.BlazorServer
 4. Abra **Layout das colunas**. Defina títulos e larguras. Para somar os valores, escolha `Amount` em **Total** e **Soma** em **Agregação**. Confira o formato `N2`. Use **Prévia**.
 5. Confira as três vendas. A soma esperada é **51,50**. Clique em **Criar** para abrir uma guia editável. A guia de origem permanece disponível.
 
-Se a fonte não aparecer, confira a guia **Dados** e as permissões da aplicação. **Adicionar fonte de dados** altera o rascunho. Uma fonte em memória precisa de registros fornecidos pela aplicação para executar a prévia.
+Para usar o catálogo da P1.5, veja [como integrar fontes de dados](Fontes-de-dados). Se a fonte não aparecer, confira a guia **Dados** e as permissões da aplicação. **Adicionar fonte de dados** altera o rascunho. Uma fonte em memória precisa de registros fornecidos pela aplicação para executar a prévia.
 
 ## Qual cartão escolher?
 

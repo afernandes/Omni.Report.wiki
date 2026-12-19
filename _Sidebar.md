@@ -12,6 +12,11 @@
 
 - [Autoria de relatórios](Autoria-de-relatorios)
 - [Fontes de dados](Fontes-de-dados)
+  - [Catálogo e JSON](Catalogo-e-JSON)
+  - [Importar CSV](Importar-CSV)
+  - [XML e NF-e](Importar-XML-e-NFe)
+  - [Serviços HTTP](Servicos-HTTP)
+  - [Provedor próprio](Provedor-de-dados-personalizado)
 - [Expressões, formatação e funções C#](Expressoes-e-formatacao)
 - [Rich Text · Exemplos 32 a 34](Rich-Text)
   - [Editar no Designer](Rich-Text-no-Designer)

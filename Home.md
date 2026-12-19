@@ -23,6 +23,7 @@
 | Testar uma expressão por registro ou expor funções C# ao Designer | [Expressões e formatação](Expressoes-e-formatacao) |
 | Traduzir o Viewer e o Designer ou acrescentar um idioma | [Localização e idiomas](Localizacao) |
 | Editar células, mesclar linhas e montar uma matriz por loja | [Tutorial do editor visual do Tablix](Editor-visual-do-Tablix) |
+| Integrar fontes no Designer e no Code First | [Catálogo e JSON](Catalogo-e-JSON), [CSV](Importar-CSV), [XML e NF-e](Importar-XML-e-NFe), [HTTP](Servicos-HTTP) e [provedor próprio](Provedor-de-dados-personalizado) |
 | Conectar dados, agrupar registros ou criar uma matriz | [Fontes de dados](Fontes-de-dados) e [Tablix e paginação](Tablix-e-paginacao) |
 | Configurar uma matriz consolidada ou por loja e conferir as saídas em PDF e XLSX | [Guia prático do PR #316](Matrizes-consolidadas-e-por-mestre) |
 | Salvar no Designer, reabrir no Code First ou trabalhar com Git | [Formato nativo e CLI](Formato-nativo-e-CLI) |
