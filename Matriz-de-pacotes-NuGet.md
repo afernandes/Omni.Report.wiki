@@ -44,7 +44,7 @@ Os nomes na segunda coluna são os sufixos de `AndersonN.Omni.Report.`. Por exem
 | Preciso de | Pacote | Observação |
 |---|---|---|
 | PDF vetorial | `Output.Pdf` | Inclui Skia e HarfBuzz |
-| Excel | `Output.Excel` | Inclui ClosedXML |
+| [Excel](Exportacao-Excel) | `Output.Excel` | ClosedXML para layout e Open XML para análise na P2.2 |
 | Word | `Output.Docx` | Inclui Open XML e o suporte a imagens |
 | Imagens PNG e TIFF | `Output.Image` | Rasterização com Skia |
 | Página HTML ou SVG | `Output.Html` ou `Output.Svg` | HTML usa o exportador SVG |

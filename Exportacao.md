@@ -1,3 +1,5 @@
+**Excel** · [Aprenda a exportar páginas, configurar colunas no Designer, agrupar dados e escrever XLSX no Code First](Exportacao-Excel).
+
 ## Escolha pelo uso da saída
 
 | Objetivo | Formatos |

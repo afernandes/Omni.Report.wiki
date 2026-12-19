@@ -129,7 +129,7 @@ Na [página do exemplo 22](https://github.com/afernandes/Omni.Report/blob/168744
 
 Para um pacote aberto com `RenderedReportFile.OpenPackage`, use `PreparedReport`. A busca percorre lotes, o mapa lê o índice de seções e as miniaturas usam o cache visual próprio. O [tutorial completo](Documento-repdoc) inclui um componente com descarte e um teste de 100 mil registros.
 
-O [PDF incremental](PDF-incremental) lê uma página por vez e mostra o progresso. O XLSX ainda materializa a seleção. O botão de exportação XLSX depende do exportador registrado pelo host. Para impressão, veja a precedência entre driver, callback e diálogo em [Impressão](Impressao).
+O [PDF incremental](PDF-incremental) lê uma página por vez e mostra o progresso. O [diálogo do Excel](Exportacao-Excel) permite escolher o layout das páginas ou uma consulta analítica autorizada. O layout materializa a seleção. Listagens compatíveis podem usar leitura sequencial no modo de dados. O botão XLSX depende do registro do exportador pelo host. Para impressão, veja a precedência entre driver, callback e diálogo em [Impressão](Impressao).
 
 [Opções do componente](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/src/Blazor/Reporting.Viewer.Blazor/ReportViewerOptions.cs) · [Pesquisa via C#](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/docs/pesquisa-reportviewer.md) · [Localização e idiomas](Localizacao) · [Abrir um .repdoc](Documento-repdoc)
 

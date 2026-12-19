@@ -49,6 +49,7 @@
 - [PDF incremental e download próprio](PDF-incremental)
 - [Localização e idiomas](Localizacao)
 - [Hospedagem e DI](Hospedagem-e-DI)
+- [Excel · layout e dados para análise](Exportacao-Excel)
 - [Exportação](Exportacao)
 - [Impressão](Impressao)
 

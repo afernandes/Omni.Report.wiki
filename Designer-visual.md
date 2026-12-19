@@ -3,6 +3,7 @@
 Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tree/8d0c4e9e697101120674e82a1f61e8be8cc70716). A versão 0.1.1 é anterior a esta entrega.
 
 - [Criar relatórios com os oito assistentes e conferir a amostra](Assistentes-de-relatorios)
+- [Configurar a projeção e exportar para Excel](Exportacao-Excel)
 - [Adicionar fontes de dados ao relatório](Fontes-de-dados)
 - [Registrar modelos e assistentes da aplicação](Modelos-personalizados)
 - [Editar tabelas e matrizes, formatar células e copiar intervalos](Editor-visual-do-Tablix)

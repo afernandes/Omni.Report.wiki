@@ -7,6 +7,7 @@
 | Você quer… | Abra |
 | --- | --- |
 | Gerar um PDF ou rodar as amostras | [Primeiros passos](Primeiros-passos) |
+| Gerar XLSX por página, agrupar vendas ou exportar 100 mil registros | [Tutorial de Excel](Exportacao-Excel) |
 | Exportar documentos grandes e controlar o download | [PDF incremental e entrega por fluxo](PDF-incremental) |
 | Escolher as bibliotecas para o seu aplicativo | [Instalação](Instalacao-e-pacotes) · [Matriz NuGet por cenário](Matriz-de-pacotes-NuGet) |
 | Desenhar um comprovante, guardar a segunda via e imprimir | [Canvas e documentos](Canvas-e-documentos) |
