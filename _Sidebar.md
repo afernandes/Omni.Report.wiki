@@ -15,6 +15,7 @@
   - [Catálogo e JSON](Catalogo-e-JSON)
   - [Importar CSV](Importar-CSV)
   - [XML e NF-e](Importar-XML-e-NFe)
+  - [Paginação incremental de grupos](Paginacao-incremental)
   - [Serviços HTTP](Servicos-HTTP)
   - [Provedor próprio](Provedor-de-dados-personalizado)
 - [Expressões, formatação e funções C#](Expressoes-e-formatacao)

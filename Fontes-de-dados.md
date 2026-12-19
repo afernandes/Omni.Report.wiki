@@ -9,6 +9,7 @@ Exemplos para .NET 10 na [revisão da P1.5](https://github.com/afernandes/Omni.R
 | Registrar dados do sistema ou ler uma coleção JSON | [Catálogo por escopo e pedidos](Catalogo-e-JSON) |
 | Ler um arquivo delimitado sem perder códigos com zeros e decimais | [Produtos em CSV](Importar-CSV) |
 | Selecionar elementos repetidos, atributos e namespaces | [Itens de uma NF-e](Importar-XML-e-NFe) |
+| Ler grupos ordenados ou uma API paginada na revisão do PR #365 | [Grupos e subtotais](Paginacao-incremental) · [Paginação REST](Servicos-HTTP#paginação-rest-com-json) |
 | Chamar uma API com parâmetros de rota, consulta e cabeçalho | [GET com respostas JSON e XML](Servicos-HTTP) |
 | Oferecer uma fonte de domínio no assistente | [Provedor de estoque](Provedor-de-dados-personalizado) |
 
