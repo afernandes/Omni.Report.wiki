@@ -36,6 +36,7 @@
   - [Assistentes de criação](Assistentes-de-relatorios)
   - [Modelos personalizados](Modelos-personalizados)
 - [Fontes e tipografia](Fontes-e-tipografia)
+- [Estilos, regras e temas](Estilos-e-formatacao-condicional)
 - [Cores e preenchimentos](Cores-e-preenchimentos)
 - [Modelos, comandos e prévia](Designer-espaco-de-trabalho)
 - [Designer no celular e no tablet](Designer-movel)

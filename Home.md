@@ -19,6 +19,7 @@
 | Organizar o Designer ou editar pelo celular | [Espaço de trabalho](Designer-espaco-de-trabalho) e [Designer móvel](Designer-movel) |
 | Formatar valores, paginar contratos e abrir recibos pelo Tablix | [Rich Text](Rich-Text) · [Designer](Rich-Text-no-Designer) · [Code First e Canvas](Rich-Text-em-CSharp) |
 | Escolher fontes, registrar TTF ou OTF e conferir o PDF | [Fontes e tipografia](Fontes-e-tipografia) |
+| Destacar valores, criar regras e reutilizar estilos por empresa | [Estilos e formatação condicional](Estilos-e-formatacao-condicional) · PR #366 |
 | Configurar cores, gradientes e temas por empresa | [Cores e preenchimentos](Cores-e-preenchimentos) |
 | Desenhar um relatório e exibi-lo no Blazor | [Designer visual](Designer-visual) e [ReportViewer](ReportViewer) |
 | Configurar parâmetros, listas em cascata e valores fixos do aplicativo | [Parâmetros de relatório](Parametros-de-relatorio) |
