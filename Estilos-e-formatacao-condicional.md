@@ -1,6 +1,6 @@
-**Versão de desenvolvimento** · Este guia acompanha o [PR #366](https://github.com/afernandes/Omni.Report/pull/366), na [revisão ec0d166](https://github.com/afernandes/Omni.Report/tree/ec0d166142882dd686de8d0c8fae2b432db34235). Os exemplos usam o código-fonte dessa revisão. O pacote 0.1.1 não inclui essas APIs.
+**Versão de desenvolvimento** · Este guia acompanha o [PR #366](https://github.com/afernandes/Omni.Report/pull/366), na [revisão 235b0e3](https://github.com/afernandes/Omni.Report/tree/235b0e3bec7b939a40d8b8b42a17a6a0ffc12e35). Os exemplos usam o código-fonte dessa revisão. O pacote 0.1.1 não inclui essas APIs.
 
-Comece pelo [exemplo 35](https://github.com/afernandes/Omni.Report/blob/ec0d166142882dd686de8d0c8fae2b432db34235/samples/Reporting.Samples.CodeFirst/Reports/Sample35_Receivables.cs) para destacar saldos negativos em vermelho e atrasos em negrito. A fatura 12 reúne as duas condições. Abra o exemplo 17 para experimentar as versões de tema no Designer.
+Comece pelo [exemplo 35](https://github.com/afernandes/Omni.Report/blob/235b0e3bec7b939a40d8b8b42a17a6a0ffc12e35/samples/Reporting.Samples.CodeFirst/Reports/Sample35_Receivables.cs) para destacar saldos negativos em vermelho e atrasos em negrito. A fatura 12 reúne as duas condições. Abra o exemplo 17 para experimentar as versões de tema no Designer.
 
 | Objetivo | Seção |
 |---|---|
