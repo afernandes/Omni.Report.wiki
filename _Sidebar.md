@@ -39,6 +39,7 @@
 - [Estilos, regras e temas](Estilos-e-formatacao-condicional)
 - [Cores e preenchimentos](Cores-e-preenchimentos)
 - [Marca-d’água por página](Marca-dagua)
+- [Rotação de texto · Exemplo 36](Rotacao-de-texto)
 - [Modelos, comandos e prévia](Designer-espaco-de-trabalho)
 - [Designer no celular e no tablet](Designer-movel)
 - [Edição direta de texto e editores de componentes](Editores-de-componentes)
