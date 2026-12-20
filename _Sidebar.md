@@ -38,6 +38,7 @@
 - [Fontes e tipografia](Fontes-e-tipografia)
 - [Estilos, regras e temas](Estilos-e-formatacao-condicional)
 - [Cores e preenchimentos](Cores-e-preenchimentos)
+- [Marca-d’água por página](Marca-dagua)
 - [Modelos, comandos e prévia](Designer-espaco-de-trabalho)
 - [Designer no celular e no tablet](Designer-movel)
 - [Edição direta de texto e editores de componentes](Editores-de-componentes)
