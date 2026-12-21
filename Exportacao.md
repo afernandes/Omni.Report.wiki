@@ -40,3 +40,5 @@ O fragmento usa um `ReportPaginator`, uma `PaginationRequest` válida e um token
 - Para documentos extensos, prefira PNG separado por página ao PNG vertical único. Teste dimensões, cancelamento e limites no volume esperado. O PDF e o HTML têm objetivos diferentes de planilhas ou JSON, portanto compare cada formato com o uso esperado.
 
 [Exportadores e contratos](https://github.com/afernandes/Omni.Report/tree/main/src/Output) · [Fluxo em disco e medições](https://github.com/afernandes/Omni.Report/blob/main/docs/plano-evolucao-tablix-viewer-exportacao-designer.md)
+
+Veja também [Configurar imagens no PDF](Diagnosticos-de-conteineres-e-imagens-no-PDF).

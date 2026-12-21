@@ -10,6 +10,7 @@
 | Gerar XLSX por página, agrupar vendas ou exportar 100 mil registros | [Tutorial de Excel](Exportacao-Excel) |
 | Ler grupos ordenados e APIs paginadas sob demanda | [Paginação incremental](Paginacao-incremental) · [Paginação REST](Servicos-HTTP#paginação-rest-com-json) |
 | Exportar documentos grandes e controlar o download | [PDF incremental e entrega por fluxo](PDF-incremental) |
+| Investigar recortes e reduzir fotos no PDF | [Diagnósticos e qualidade de imagens](Diagnosticos-de-conteineres-e-imagens-no-PDF) |
 | Escolher as bibliotecas para o seu aplicativo | [Instalação](Instalacao-e-pacotes) · [Matriz NuGet por cenário](Matriz-de-pacotes-NuGet) |
 | Desenhar um comprovante, guardar a segunda via e imprimir | [Canvas e documentos](Canvas-e-documentos) |
 | Reabrir, pesquisar, imprimir ou exportar uma segunda via | [REPDOC v3, da emissão à segunda via](Documento-repdoc) e [ReportViewer](ReportViewer) |

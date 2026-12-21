@@ -183,3 +183,5 @@ No [REPDOC v3](Documento-repdoc), o conteúdo já está projetado na página. Gu
 3. Imprima em tamanho real, sem ajuste automático de escala, e repita a leitura no equipamento da operação.
 
 Os testes automatizados usam Skia, GDI, SVG, PDF e, quando disponível, Microsoft Print to PDF pelo Windows Spooler. A impressora virtual não mede contraste e resolução do equipamento físico. Consulte os [comandos de validação e os benchmarks](https://github.com/afernandes/Omni.Report/blob/main/docs/rotacao-de-conteineres.md). A carga de mil páginas do exemplo excede o limite padrão de 256 MiB expandidos. A opção `--large-fixture` é exclusiva do benchmark para cargas locais conhecidas.
+
+Veja também [Localizar e corrigir recortes com AREA001 e AREA002](Diagnosticos-de-conteineres-e-imagens-no-PDF).

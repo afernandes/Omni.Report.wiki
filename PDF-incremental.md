@@ -125,3 +125,5 @@ No ensaio de 100 mil pedidos e 2.273 páginas, a mediana do pico gerenciado do e
 - [Medições do exportador e comandos para reprodução](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/docs/benchmarks.md#pdf-incremental-por-página)
 - [Medições do Viewer e limites da validação de impressão](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/docs/saida-reportviewer.md)
 - [Escolha de formatos](Exportacao) e [matriz de pacotes](Matriz-de-pacotes-NuGet)
+
+Veja também [Escolher qualidade JPEG e resolução máxima](Diagnosticos-de-conteineres-e-imagens-no-PDF).

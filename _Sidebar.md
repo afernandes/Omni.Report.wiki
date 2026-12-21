@@ -54,6 +54,7 @@
 - [ReportViewer](ReportViewer)
 - [REPDOC v3 e CanvasViewer](Documento-repdoc)
 - [PDF incremental e download próprio](PDF-incremental)
+- [Recortes e imagens no PDF](Diagnosticos-de-conteineres-e-imagens-no-PDF)
 - [Localização e idiomas](Localizacao)
 - [Hospedagem e DI](Hospedagem-e-DI)
 - [Excel · layout e dados para análise](Exportacao-Excel)

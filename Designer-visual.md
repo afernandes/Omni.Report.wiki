@@ -66,3 +66,5 @@ Para exibir os controles em outro idioma ou personalizar uma tradução do aplic
 ## Texto formatado na P1.3
 
 [Editar texto formatado](Rich-Text-no-Designer) para combinar campos, estilos, expressões e ações na mesma caixa.
+
+Veja também [Investigar recortes em grupos aninhados](Diagnosticos-de-conteineres-e-imagens-no-PDF).
