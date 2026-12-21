@@ -1,5 +1,7 @@
 # Rotação de imagens e códigos
 
+Para manter o código, a imagem e o texto juntos ao girar, siga o [exemplo 36D de agrupamento](Agrupamento-e-rotacao-de-conteineres).
+
 [Execute o aplicativo de exemplos](Primeiros-passos) e abra `/designer`. Os exemplos desta página usam o código da `main` a partir do [PR #373](https://github.com/afernandes/Omni.Report/pull/373).
 
 A propriedade `Angle` aceita 0°, 90°, 180° e 270° no sentido horário. A posição, as dimensões externas, o fundo e a borda permanecem fixos. Um giro de 90° ou 270° troca os eixos locais. Para desenhar um código de 78 × 22 mm na vertical, reserve **22 mm de largura e 78 mm de altura**.

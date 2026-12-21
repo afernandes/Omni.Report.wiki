@@ -7,6 +7,7 @@
 | Girar um texto simples por registro | [36 · Etiquetas](Rotacao-de-texto) |
 | Preservar a seleção e o link de cada trecho | [36B · Rich Text](Rotacao-de-texto#texto-formatado) |
 | Girar um logotipo, Code 128 ou QR Code | [36C · Imagens e códigos](Rotacao-de-imagens-e-codigos) |
+| Girar a etiqueta inteira com uma origem comum | [36D · Etiquetas agrupadas](Agrupamento-e-rotacao-de-conteineres) |
 | Habilitar o giro no meu componente | [29 · Selo de vencimento](#componente-externo) |
 
 ## Designer
@@ -30,7 +31,7 @@ Selecione um controle no exemplo **29 · Expiry badge**, **36 · Etiquetas rotac
 | Home / End | Vai a 0° ou ao último grau inteiro permitido |
 | Ctrl+Z / Ctrl+Y | Desfaz ou refaz a operação |
 
-Se um dos componentes estiver bloqueado, sem suporte a rotação, com uma expressão em `Angle` ou com uma restrição incompatível, o manipulador fica indisponível. Edite a expressão pelo **fx**. A manipulação direta vale para controles de primeiro nível da banda. Grupos e contêineres aninhados permanecem no estudo R.6F.
+Se um dos componentes estiver bloqueado, sem suporte a rotação, com uma expressão em `Angle` ou com uma restrição incompatível, o manipulador fica indisponível. Edite a expressão pelo **fx**. A partir do [PR #374](https://github.com/afernandes/Omni.Report/pull/374), entre no grupo com **Enter** ou dois cliques para manipular os filhos no nível ativo. Veja [agrupamento e rotação de contêineres](Agrupamento-e-rotacao-de-conteineres).
 
 ### Como conferir o resultado
 

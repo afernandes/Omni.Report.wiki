@@ -2,6 +2,8 @@
 
 Veja como [girar uma seleção com o mouse ou o teclado](Giro-no-Designer).
 
+Para mover ou girar vários controles como uma unidade, veja [como agrupar, entrar e editar os filhos](Agrupamento-e-rotacao-de-conteineres#agrupar-no-designer).
+
 Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tree/8d0c4e9e697101120674e82a1f61e8be8cc70716). A versão 0.1.1 é anterior a esta entrega.
 
 - [Criar relatórios com os oito assistentes e conferir a amostra](Assistentes-de-relatorios)

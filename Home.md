@@ -25,6 +25,7 @@
 | Girar rótulos e códigos por registro em etiquetas | [Rotação de texto · Exemplo 36](Rotacao-de-texto) |
 | Girar componentes com o mouse e o teclado ou habilitar o giro em uma extensão | [Giro no Designer](Giro-no-Designer) |
 | Girar imagens e validar a leitura de barras e QR Codes | [Imagens e códigos · Exemplo 36C](Rotacao-de-imagens-e-codigos) |
+| Agrupar controles, editar os filhos e girar uma etiqueta inteira | [Contêineres aninhados · Exemplo 36D](Agrupamento-e-rotacao-de-conteineres) |
 | Desenhar um relatório e exibi-lo no Blazor | [Designer visual](Designer-visual) e [ReportViewer](ReportViewer) |
 | Configurar parâmetros, listas em cascata e valores fixos do aplicativo | [Parâmetros de relatório](Parametros-de-relatorio) |
 | Testar uma expressão por registro ou expor funções C# ao Designer | [Expressões e formatação](Expressoes-e-formatacao) |

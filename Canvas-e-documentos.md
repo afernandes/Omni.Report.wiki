@@ -2,6 +2,8 @@
 
 Consulte [texto simples e formatado](Rotacao-de-texto#canvas-low-level) e [imagens e códigos](Rotacao-de-imagens-e-codigos#canvas-low-level).
 
+O [exemplo 36D](Agrupamento-e-rotacao-de-conteineres#canvas-low-level) combina `Container` e `DrawContainer` com coordenadas locais e recortes aninhados.
+
 Se você precisa apenas do arquivo PDF, o caminho mais curto é desenhar em `SkiaPdfRenderingContext`. Se precisa enviar o mesmo resultado a vários destinos ou reimprimir em outra execução, grave as páginas com `RecordingRenderingContext`.
 
 > Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/3a93ec850e88674fce0429a53798530314c123ec). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.

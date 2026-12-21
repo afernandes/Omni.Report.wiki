@@ -42,6 +42,7 @@
 - [Rotação de texto · Exemplo 36](Rotacao-de-texto)
 - [Giro no Designer e componentes externos](Giro-no-Designer)
 - [Imagens, barras e QR · 36C](Rotacao-de-imagens-e-codigos)
+- [Agrupamento e rotação · 36D](Agrupamento-e-rotacao-de-conteineres)
 - [Modelos, comandos e prévia](Designer-espaco-de-trabalho)
 - [Designer no celular e no tablet](Designer-movel)
 - [Edição direta de texto e editores de componentes](Editores-de-componentes)

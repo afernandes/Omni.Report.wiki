@@ -1,5 +1,7 @@
 ## REPDOC v3 — salvar e reabrir um relatório paginado
 
+Para reproduzir etiquetas com grupos rotacionados na versão da `main` a partir do PR #374, consulte [Reabrir o documento preparado](Agrupamento-e-rotacao-de-conteineres#reabrir-o-documento-preparado).
+
 > Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) atualizado pelo [PR #361](https://github.com/afernandes/Omni.Report/pull/361) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/16874455c14b7cbb6d77757c47244a8393bc8ada). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
 
 Imagine um PDV que precisa reimprimir amanhã a nota emitida hoje. Grave um `.repdoc` na emissão. Outro processo poderá pesquisar a nota, imprimir uma segunda via ou exportar páginas para PDF sem consultar os dados nem executar novamente o desenho.
