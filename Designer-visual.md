@@ -1,5 +1,7 @@
 ## Criar e salvar um relatório
 
+Veja como [girar uma seleção com o mouse ou o teclado](Giro-no-Designer).
+
 Recursos da [main após o PR #333](https://github.com/afernandes/Omni.Report/tree/8d0c4e9e697101120674e82a1f61e8be8cc70716). A versão 0.1.1 é anterior a esta entrega.
 
 - [Criar relatórios com os oito assistentes e conferir a amostra](Assistentes-de-relatorios)

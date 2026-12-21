@@ -21,6 +21,8 @@ Em `/designer`, use **23 · Sales by store** para acompanhar os [assistentes de 
 | [34 · Rich Tablix](Rich-Text) | Recibos com navegação por linha |
 | [35 · Contas a receber](Estilos-e-formatacao-condicional) | Temas, herança e regras por registro · PR #366 |
 | [36 · Etiquetas rotacionadas](Rotacao-de-texto) | Ângulo por registro, código vertical e hiperlink · PR #368 |
+| [36B · Texto formatado girado](Rotacao-de-texto#texto-formatado) | Seleção, busca e links por trecho |
+| [36C · Imagens e códigos girados](Rotacao-de-imagens-e-codigos) | Logo, Code 128 e QR Code nas quatro orientações |
 
 [Rode as amostras](Primeiros-passos) para gerar os arquivos localmente. Na aplicação Blazor, abra `/designer` para editar e `/samples-repx` para ver definições prontas. O caso 22 está na rota `/report/dispatch-register`.
 

@@ -23,6 +23,8 @@
 | Configurar cores, gradientes e temas por empresa | [Cores e preenchimentos](Cores-e-preenchimentos) |
 | Aplicar timbre, rascunho e aviso final conforme a página | [Marca-d’água por página](Marca-dagua) |
 | Girar rótulos e códigos por registro em etiquetas | [Rotação de texto · Exemplo 36](Rotacao-de-texto) |
+| Girar componentes com o mouse e o teclado ou habilitar o giro em uma extensão | [Giro no Designer](Giro-no-Designer) |
+| Girar imagens e validar a leitura de barras e QR Codes | [Imagens e códigos · Exemplo 36C](Rotacao-de-imagens-e-codigos) |
 | Desenhar um relatório e exibi-lo no Blazor | [Designer visual](Designer-visual) e [ReportViewer](ReportViewer) |
 | Configurar parâmetros, listas em cascata e valores fixos do aplicativo | [Parâmetros de relatório](Parametros-de-relatorio) |
 | Testar uma expressão por registro ou expor funções C# ao Designer | [Expressões e formatação](Expressoes-e-formatacao) |

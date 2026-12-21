@@ -1,5 +1,7 @@
 > Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/3a93ec850e88674fce0429a53798530314c123ec). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
 
+Para girar parágrafos e preservar as áreas de navegação, veja [o exemplo 36B](Rotacao-de-texto#texto-formatado).
+
 ## Gerar as quatro saídas de demonstração
 
 ```powershell
