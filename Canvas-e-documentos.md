@@ -6,7 +6,7 @@ O [exemplo 36D](Agrupamento-e-rotacao-de-conteineres#canvas-low-level) combina `
 
 Se você precisa apenas do arquivo PDF, o caminho mais curto é desenhar em `SkiaPdfRenderingContext`. Se precisa enviar o mesmo resultado a vários destinos ou reimprimir em outra execução, grave as páginas com `RecordingRenderingContext`.
 
-> Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/3a93ec850e88674fce0429a53798530314c123ec). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
+> Guia do [PR #376](https://github.com/afernandes/Omni.Report/pull/376) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/41899a45fd41809e3d164f2dac2537285134d6c2). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
 
 ## 1. Gerar um PDF direto
 
@@ -119,9 +119,9 @@ Para uma impressora física, escolha a fila correta e omita `OutputFile`. Para E
 | Guardar o resultado para reprodução futura | `RenderedReportFile.Save` e `OpenPackage` com `.repdoc` |
 | Enviar um documento final ao destinatário | PDF |
 
-O [REPDOC v3](Documento-repdoc) reúne páginas JSON independentes em um pacote ZIP. `Load` materializa o documento inteiro. Use `OpenPackage` para ler por posição. Os limites padrão são 32 MiB de arquivo, 256 MiB expandidos e 32 MiB para materialização integral. O arquivo contém os dados impressos. Restrinja o acesso e mantenha as fontes instaladas no destino.
+O [REPDOC v4](Documento-repdoc) reúne páginas JSON independentes em um pacote ZIP. `Load` materializa o documento inteiro. Use `OpenPackage` para ler por posição. Os limites padrão são 32 MiB de arquivo, 256 MiB expandidos e 32 MiB para materialização integral. O arquivo contém os dados impressos. Restrinja o acesso e mantenha as fontes instaladas no destino.
 
-[Contrato REPDOC v3](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/plano-documento-canvas.md) · [Arquitetura modular](Arquitetura) · [Matriz NuGet](Matriz-de-pacotes-NuGet)
+[Contrato REPDOC v4](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/docs/plano-documento-canvas.md) · [Arquitetura modular](Arquitetura) · [Matriz NuGet](Matriz-de-pacotes-NuGet)
 
 
 ## Texto formatado na P1.3

@@ -13,7 +13,7 @@ Um PDV pode gravar um comprovante em `.repdoc` e um serviço de retaguarda pode 
 
 ### 1. Exportar sem o Viewer
 
-Use a referência a `src/Output/Reporting.Output.Pdf/Reporting.Output.Pdf.csproj` ou o pacote local `AndersonN.Omni.Report.Output.Pdf`. O consumidor do documento preparado dispensa o Core. Para criar o arquivo de entrada, siga o [tutorial do REPDOC v3](Documento-repdoc).
+Use a referência a `src/Output/Reporting.Output.Pdf/Reporting.Output.Pdf.csproj` ou o pacote local `AndersonN.Omni.Report.Output.Pdf`. O consumidor do documento preparado dispensa o Core. Para conferir a política de cache por seleção, consulte [Limites do REPDOC](Documento-repdoc#8-configurar-os-limites). Para criar o arquivo de entrada, siga o [tutorial do REPDOC v4](Documento-repdoc).
 
 ```csharp
 using Reporting.Layout;

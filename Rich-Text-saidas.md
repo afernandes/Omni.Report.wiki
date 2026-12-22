@@ -30,7 +30,7 @@ O motor determina as quebras antes de gerar a página. Cada fragmento conhece se
 ## Escolher o formato de arquivo
 
 - Para editar amanhã, salve a definição `.omnireport`. Ao reabrir, forneça novamente os registros. Para controle de versão também existe `.omnireport.json`.
-- Para conservar a emissão, use [REPDOC v3](Documento-repdoc). Texto simples e formatado usam o mesmo pacote. As linhas e os trechos preservam posições e estilos. Mantenha as fontes disponíveis na reprodução.
+- Para conservar a emissão, use [REPDOC v4](Documento-repdoc). Texto simples e formatado usam o mesmo pacote. As linhas e os trechos preservam posições e estilos. Mantenha as fontes disponíveis na reprodução.
 - Para intercâmbio com RDL, guarde a definição nativa e examine os diagnósticos de conversão. O modo estrito permite recusar perdas. A validação do esquema e a reabertura pelo Omni.Report não garantem execução em um servidor SSRS. Consulte a [cobertura de RDL](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/plano-p1-3-texto-formatado.md#persistência-e-intercâmbio).
 
 ## Planejar um lote grande
@@ -39,6 +39,6 @@ Uma expressão numérica isolada permite que o Excel mantenha o tipo da célula.
 
 Na [comparação de desempenho](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/benchmarks.md#otimizações-g1-e-g2), o lote misto de 100 mil registros gerou 2.273 páginas. Após as otimizações, a paginação levou 3,02 s e o XLSX, 5,54 s na mediana de três execuções locais. O pico do processo ainda foi de cerca de 1 GiB. Repita o teste com seus dados, fontes e ambiente antes de definir capacidade.
 
-**Leitura de documentos grandes.** Na [homologação do REPDOC v3](https://github.com/afernandes/Omni.Report/blob/3a93ec850e88674fce0429a53798530314c123ec/docs/benchmarks.md#repdoc-v3), o caso formatado ocupou 4,41 MiB no disco e cerca de 210 MiB expandidos. Use `OpenPackage` para consultar por página. A carga integral com `Load` excederia o orçamento padrão de 32 MiB.
+**Leitura de documentos grandes.** O [exemplo com 100 mil registros](Documento-repdoc#testar-um-documento-com-100-mil-registros) ocupa cerca de 210 MiB expandidos no teste do v4. Abra com `OpenPackage` para consultar por página. A carga integral com `Load` excederia o orçamento padrão de 32 MiB.
 
 [Galeria de Rich Text](Rich-Text) · [Autoria em C#](Rich-Text-em-CSharp)

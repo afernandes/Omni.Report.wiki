@@ -13,7 +13,7 @@
 | Investigar recortes e reduzir fotos no PDF | [Diagnósticos e qualidade de imagens](Diagnosticos-de-conteineres-e-imagens-no-PDF) |
 | Escolher as bibliotecas para o seu aplicativo | [Instalação](Instalacao-e-pacotes) · [Matriz NuGet por cenário](Matriz-de-pacotes-NuGet) |
 | Desenhar um comprovante, guardar a segunda via e imprimir | [Canvas e documentos](Canvas-e-documentos) |
-| Reabrir, pesquisar, imprimir ou exportar uma segunda via | [REPDOC v3, da emissão à segunda via](Documento-repdoc) e [ReportViewer](ReportViewer) |
+| Reabrir, pesquisar, imprimir ou exportar uma segunda via | [REPDOC v4, da emissão à segunda via](Documento-repdoc) e [ReportViewer](ReportViewer) |
 | Entender o que cada módulo traz para a aplicação | [Arquitetura modular](Arquitetura) |
 | Montar listas, matrizes, etiquetas, comprovantes e faturas | [Assistentes de criação de relatórios](Assistentes-de-relatorios) |
 | Adicionar modelos da aplicação e geradores C# à galeria | [Modelos e assistentes personalizados](Modelos-personalizados) |

@@ -15,7 +15,7 @@ Os nomes na segunda coluna são os sufixos de `AndersonN.Omni.Report.`. Por exem
 | Gerar PDF vetorial diretamente pelo Canvas | `Rendering.Skia` | `SkiaPdfRenderingContext` com texto selecionável |
 | Desenhar em uma superfície GDI fornecida pela aplicação | `Rendering.Gdi` | `GdiRenderingContext` no Windows |
 | Fazer PDF direto e imprimir via `PrintDocument` | `Rendering.Skia` + `Rendering.Gdi` | Os dois caminhos do [Minimal](https://github.com/afernandes/Omni.Report/tree/c04a2e31a8a3e307aa772b7086220166e35b5b15/samples/Reporting.Samples.Minimal) |
-| [Gravar ou consultar um REPDOC v3](Documento-repdoc) | `Document` | `RenderedReportFile.OpenPackage` e `RepDocPageSource`. Inclui Canvas e Drawing, sem Core |
+| [Gravar ou consultar um REPDOC v4](Documento-repdoc) | `Document` | `RenderedReportFile.OpenPackage` e `RepDocPageSource`. Inclui Canvas e Drawing, sem Core |
 | Gerar PDF a partir de um `RenderedReport` ou `.repdoc` | `Output.Pdf` | `SkiaPdfExporter` |
 | Enviar páginas prontas à fila do Windows | `Printing.WindowsSpooler` | `WindowsSpoolerPrinter` em `net10.0-windows` |
 | Gravar o comprovante, gerar PDF e imprimir pelo spooler | `Output.Pdf` + `Printing.WindowsSpooler` | Ambos trazem Document. O primeiro usa Skia e o segundo usa GDI |

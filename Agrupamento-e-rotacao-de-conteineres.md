@@ -162,7 +162,7 @@ using var output = File.Create("boxes.pdf");
 await exporter.ExportAsync(source, output, PageRange.Single(1));
 ```
 
-No [REPDOC v3](Documento-repdoc), o conteúdo já está projetado na página. Guarde também a definição para continuar editando. Para impressões em lote, veja [Canvas e documentos](Canvas-e-documentos).
+No [REPDOC v4](Documento-repdoc), o conteúdo já está projetado na página. Guarde também a definição para continuar editando. Para impressões em lote, veja [Canvas e documentos](Canvas-e-documentos).
 
 ## Diagnóstico e compatibilidade
 

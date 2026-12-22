@@ -42,7 +42,7 @@ flowchart TD
 ### Três caminhos para a mesma saída
 
 1. **PDF imediato.** A aplicação abre um `SkiaPdfRenderingContext`, desenha com `PhysicalPageSetup` e finaliza o fluxo. O pacote Rendering.Skia traz Canvas e Drawing.
-2. **Segunda via.** A aplicação desenha em `RecordingRenderingContext`. Pode entregar o `RenderedReport` a um exportador ou salvar um [arquivo REPDOC v3](Documento-repdoc) para outro processo. O segundo processo precisa do adaptador de destino e das fontes usadas no original.
+2. **Segunda via.** A aplicação desenha em `RecordingRenderingContext`. Pode entregar o `RenderedReport` a um exportador ou salvar um [arquivo REPDOC v4](Documento-repdoc) para outro processo. O segundo processo precisa do adaptador de destino e das fontes usadas no original.
 3. **Layout orientado a dados.** O Designer ou o Code First cria uma definição. O motor decide quando repetir bandas e quebrar páginas. Os adaptadores podem consumir o resultado assim como consomem páginas gravadas pelo Canvas.
 
 ## Como uma definição vira páginas

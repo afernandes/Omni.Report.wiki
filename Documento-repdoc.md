@@ -1,8 +1,8 @@
-## REPDOC v3 — salvar e reabrir um relatório paginado
+## REPDOC v4 — salvar e reabrir um relatório paginado
 
-Para reproduzir etiquetas com grupos rotacionados na versão da `main` a partir do PR #374, consulte [Reabrir o documento preparado](Agrupamento-e-rotacao-de-conteineres#reabrir-o-documento-preparado).
+Para reproduzir etiquetas com grupos rotacionados na versão da `main` com o formato v4, consulte [Reabrir o documento preparado](Agrupamento-e-rotacao-de-conteineres#reabrir-o-documento-preparado).
 
-> Guia do [PR #360](https://github.com/afernandes/Omni.Report/pull/360) atualizado pelo [PR #361](https://github.com/afernandes/Omni.Report/pull/361) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/16874455c14b7cbb6d77757c47244a8393bc8ada). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
+> Guia do [PR #376](https://github.com/afernandes/Omni.Report/pull/376) para .NET 10, na [revisão documentada](https://github.com/afernandes/Omni.Report/tree/41899a45fd41809e3d164f2dac2537285134d6c2). Use essa revisão do código ou pacotes gerados localmente a partir dela. A versão 0.2.0 foi validada localmente e não foi publicada nesta entrega.
 
 Imagine um PDV que precisa reimprimir amanhã a nota emitida hoje. Grave um `.repdoc` na emissão. Outro processo poderá pesquisar a nota, imprimir uma segunda via ou exportar páginas para PDF sem consultar os dados nem executar novamente o desenho.
 
@@ -12,7 +12,7 @@ Imagine um PDV que precisa reimprimir amanhã a nota emitida hoje. Grave um `.re
 | Páginas prontas, trechos formatados, imagens e destinos de navegação | **.repdoc** |
 | Arquivo para entregar a quem usa um leitor de PDF | PDF |
 
-**Compatibilidade.** O leitor e o gravador usam exclusivamente a versão 3. Os JSON experimentais v1 e v2 são rejeitados. Se precisar de uma nova cópia, gere-a a partir da definição e dos dados originais ou da rotina do Canvas. Trocar a extensão do arquivo não converte o conteúdo.
+**Compatibilidade.** O leitor e o gravador usam exclusivamente a versão 4. Arquivos v1, v2 e v3 são rejeitados. Se precisar de uma nova cópia, gere-a a partir da definição e dos dados originais ou da rotina do Canvas. Trocar a extensão do arquivo não converte o conteúdo.
 
 ## 1. Experimentar no CanvasViewer
 
@@ -27,7 +27,7 @@ dotnet run --project samples/Reporting.Samples.CanvasViewer
 3. Reinicie a aplicação. Escolha **Abrir .repdoc** diretamente e selecione o arquivo salvo. A primeira nota é PS-1042.
 4. Use a lupa para procurar `West` ou escolha a segunda miniatura. Confira PS-1043.
 5. Selecione **Página atual** e exporte o PDF. Confira uma página. Troque para **Todas as páginas** e confira as duas na prévia de impressão.
-6. Para experimentar papel contínuo, baixe o [comprovante v3](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/tests/Fixtures/Document/receipt-v3.repdoc) pelo botão de download do GitHub e abra-o no aplicativo. A altura é calculada a partir do conteúdo.
+6. Para experimentar papel contínuo, baixe o [comprovante v4](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/tests/Fixtures/Document/receipt-v4.repdoc) pelo botão de download do GitHub e abra-o no aplicativo. A altura é calculada a partir do conteúdo.
 
 O atributo `data-generation-count` do elemento `.canvas-host` continua em zero após a reabertura em uma instância nova. **Salvar .repdoc** grava o documento inteiro, independentemente do intervalo escolhido para PDF ou impressão.
 
@@ -190,7 +190,7 @@ public partial class SecondCopy : IDisposable
 
 O host mantém o pacote aberto durante a vida do componente. Para trocar de arquivo, abra e valide o candidato antes de liberar o anterior. `Report` aceita um documento já materializado. `PreparedReport` recebe a fonte indexada e tem precedência quando ambos são fornecidos.
 
-Para abrir um arquivo escolhido no navegador, use `RenderedReportFile.OpenUploadAsync` com o fluxo de `IBrowserFile.OpenReadStream` e um limite explícito. O [CanvasViewer completo](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/samples/Reporting.Samples.CanvasViewer/Components/PackingSlipViewer.razor.cs) mostra cancelamento, troca de arquivo, verificação da primeira página e descarte. O envio transfere o arquivo inteiro uma vez para armazenamento temporário privado no servidor. A navegação posterior descompacta páginas sob demanda.
+Para abrir um arquivo escolhido no navegador, use `RenderedReportFile.OpenUploadAsync` com o fluxo de `IBrowserFile.OpenReadStream` e um limite explícito. O [CanvasViewer completo](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/samples/Reporting.Samples.CanvasViewer/Components/PackingSlipViewer.razor.cs) mostra cancelamento, troca de arquivo, verificação da primeira página e descarte. O envio transfere o arquivo inteiro uma vez para armazenamento temporário privado no servidor. A navegação posterior descompacta páginas sob demanda.
 
 
 ## 6. Imprimir um intervalo com segurança
@@ -232,25 +232,47 @@ public static class ReceiptPrinter
 
 Confira `PrintResult.Succeeded` e registre falhas antes de decidir sobre uma nova tentativa. A faixa nas opções é removida porque o método já selecionou as páginas. Para imprimir tudo, use `package.Validate(cancellationToken: token)` e omita `indexes` no envio. Se o driver materializar o lote, verifique o tamanho do conjunto antes de despachar. A validação do arquivo não garante que o dispositivo concluirá o trabalho.
 
-Veja os exemplos de [Windows Spooler](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/tools/quality/consumers/Printing.WindowsSpooler.cs), [ESC/POS em memória](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/tools/quality/consumers/Printing.EscPos.cs) e [configuração de impressoras](Impressao).
+Veja os exemplos de [Windows Spooler](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/tools/quality/consumers/Printing.WindowsSpooler.cs), [ESC/POS em memória](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/tools/quality/consumers/Printing.EscPos.cs) e [configuração de impressoras](Impressao).
 
-## 7. Testar um documento com 100 mil registros
+## 7. Validar etiquetas e pedidos em grande volume
 
-Na raiz do repositório, escolha um nome de arquivo ainda disponível. O medidor recusa sobrescrita.
+Na raiz da revisão indicada no início deste guia, escolha nomes de arquivos novos e execute os comandos em Release. Cada comando gera o documento e mede a gravação, a abertura e a leitura aleatória.
 
-```console
-dotnet run -c Release --project benchmarks/Reporting.Benchmarks -- --repdoc rich 100000 orders.repdoc
+```powershell
+$project = "benchmarks/Reporting.Benchmarks"
+dotnet build $project -c Release
+$dll = "$project/bin/Release/net10.0/Reporting.Benchmarks.dll"
+dotnet $dll --repdoc labels 1000 labels.repdoc
+dotnet $dll --repdoc sales 10000 sales.repdoc
+dotnet $dll --repdoc sales-rich 10000 sales-rich.repdoc
+dotnet $dll --pdf-pages indexed labels.repdoc labels-end.pdf 999-1000
 ```
 
-Abra `orders.repdoc` no CanvasViewer. Na [homologação local](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/docs/benchmarks.md#repdoc-v3), o arquivo tinha 2.273 páginas e ocupava 4,41 MiB. O conteúdo expandido ocupava cerca de 210 MiB. Fontes e ambiente podem influenciar a paginação.
+1. Abra `labels.repdoc` no CanvasViewer. Vá à página 1.000, abra as miniaturas e procure `Shelf-4000`.
+2. Exporte o intervalo `999-1000`. O resultado tem oito etiquetas com identificadores de 3993 a 4000. Cada etiqueta contém um Code 128 e um QR Code. O intervalo seleciona folhas completas.
+3. Salve o documento novamente e reabra a cópia. **Salvar .repdoc** conserva as 1.000 páginas.
+4. Abra `sales.repdoc` e `sales-rich.repdoc` separadamente. Confira a primeira loja, o subtotal de 553,37 e a busca por `Order 10000`. A versão formatada destaca o número do pedido e o valor. Ambas têm 400 páginas.
 
-- Vá à página 1.137 e confira o pedido 49.985. Em seguida, vá à última página.
-- Abra as miniaturas. O painel carrega apenas a região próxima às páginas visíveis.
-- Pesquise `Order 100000`. Uma busca global pode percorrer todas as páginas em lotes. É possível interrompê-la.
-- Selecione `2272-2273` e confira duas páginas no PDF e na prévia de impressão. Para pacotes acima do orçamento de materialização, o CanvasViewer começa em **Página atual**.
-- Para testar o mapa, gere o [contrato do exemplo 33](Rich-Text-saidas), navegue à segunda página e escolha `parties` para voltar à primeira. O relatório do medidor não contém seções.
+| Carga local | Arquivo em bytes | Abertura mediana | Leitura aleatória mediana |
+|---|---:|---:|---:|
+| 4.000 etiquetas | 5.350.074 | 8,83 ms | 1,19 ms |
+| 10.000 pedidos | 470.651 | 3,40 ms | 1,29 ms |
+| 10.000 pedidos com Rich Text | 709.194 | 2,73 ms | 4,42 ms |
 
-A leitura da última página levou 18,26 ms na mediana de 20 aberturas locais com cache aquecido. O p95 das alocações foi 3,70 MiB. A medição exclui upload, desenho na tela e impressão. Não representa o pico de memória de todo o processo.
+A abertura mede o acesso ao pacote local. Upload, desenho e impressão têm custos próprios. A validação dos PDFs conferiu os 8.000 símbolos, rotações, pedidos e subtotais. Consulte a [metodologia e os comandos de conferência](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/docs/plano-documento-canvas.md#cargas-realistas-da-p21d5).
+
+### Testar um documento com 100 mil registros
+
+Para exercitar a pesquisa em mais páginas, execute `dotnet $dll --repdoc rich 100000 orders.repdoc` no mesmo terminal. A medição local do v4 produziu 2.273 páginas em 4.638.484 bytes, com 220.291.429 bytes expandidos. O tamanho e a paginação podem mudar com as fontes e o ambiente.
+
+- Abra `orders.repdoc`, procure `Order 100000` e confira a última página. A pesquisa global pode percorrer todas as páginas e admite cancelamento.
+- Abra as miniaturas e escolha outra página. O Viewer carrega a região próxima às miniaturas visíveis.
+- Selecione as duas últimas páginas e confira o PDF. A impressão convencional pode exigir uma seleção menor que o PDF incremental.
+- Para testar o mapa de seções, use o [contrato do exemplo 33](Rich-Text-saidas). Na segunda página, escolha `parties` para voltar à primeira.
+
+### Por que a etiqueta ocupa menos espaço
+
+O gravador agrupa retângulos consecutivos compatíveis em lotes. O leitor reconstrói os módulos vetoriais na ordem original, preservando a geometria e os recortes. Essa otimização é automática no Designer, Code First e Canvas. Ela também funciona quando cada código tem um identificador diferente.
 
 ## 8. Configurar os limites
 
@@ -261,11 +283,30 @@ A leitura da última página levou 18,26 ms na mediana de 20 aberturas locais co
 | `MaxPageBytes` | 8 MiB | Uma página descompactada |
 | `MaxMetadataBytes` | 4 MiB | Manifesto, índice e mapa |
 | `MaxPages` | 10.000 | Quantidade de páginas ou posições na seleção, incluindo repetições |
-| `MaxMaterializedBytes` | 32 MiB | Carga integral em um `RenderedReport` |
+| `MaxMaterializedBytes` | 32 MiB | Dados expandidos e reserva lógica de reconstrução |
+| `MaxRectanglesPerBatch` | 4.096 | Retângulos por lote, incluindo o primeiro |
+| `MaxPrimitivesPerPage` | 65.536 | Operações por página após a expansão |
+| `MaxPageCacheBytes` | 1 MiB | Orçamento lógico por leitor de seleção. Zero desativa a reutilização |
 
 `RenderedReportFile.Load(path, maxBytes)` ajusta somente a entrada física. Para personalizar limites independentes, passe `new RepDocLimits { MaxBytes = 8 * 1024 * 1024 }` como segundo argumento de `OpenPackage` ou `OpenUploadAsync`. No CanvasViewer, defina a variável de ambiente `CanvasViewer__MaxBytes=8388608` antes de iniciar o processo para restringir o upload a 8 MiB.
 
-O [PDF incremental](PDF-incremental) pode exportar a seleção inteira mesmo quando ela excede `MaxMaterializedBytes`. Os demais limites continuam ativos. Exportadores e drivers convencionais materializam a seleção. O Viewer verifica seu orçamento. Em código próprio, use `CanMaterialize(inicio, quantidade)` antes de acionar esses caminhos. O método estima o tamanho do JSON das páginas, sem incluir bitmaps decodificados nem o arquivo final. `Materialize()` também contabiliza os metadados. Prefira intervalos menores se a seleção exceder a cota.
+O [PDF incremental](PDF-incremental) pode exportar a seleção inteira mesmo quando ela excede `MaxMaterializedBytes`. Os demais limites continuam ativos. Exportadores e drivers convencionais materializam a seleção. O Viewer verifica seu orçamento. Em código próprio, use `CanMaterialize(inicio, quantidade)` antes de acionar esses caminhos. O método considera as páginas expandidas, os recursos de marca-d’água compartilhados e uma reserva de 256 bytes por retângulo adicional. Esse orçamento não mede o heap nem inclui os bitmaps decodificados ou o PDF final. `Materialize()` também contabiliza os metadados. Prefira intervalos menores se a seleção exceder a cota.
+
+### Exportar sem materializar todas as páginas
+
+```csharp
+using Reporting.Layout;
+using Reporting.Output;
+using Reporting.Output.Pdf;
+
+var limits = new RepDocLimits { MaxPageCacheBytes = 1024 * 1024 };
+using var package = RenderedReportFile.OpenPackage("labels.repdoc", limits);
+using var output = new FileStream("dispatch.pdf", FileMode.CreateNew, FileAccess.Write);
+IReportExporter exporter = new SkiaPdfExporter();
+await exporter.ExportAsync(package, output, new PageRange(999, 1000));
+```
+
+A primeira passagem verifica a seleção e reúne fontes e destinos. A segunda desenha o PDF. O cache permite reutilizar conteúdo igual depois da verificação de cada entrada, mesmo que o número da página mude. Seleções de até oito páginas podem reter até oito conteúdos dentro do orçamento. Seleções maiores retêm o último conteúdo elegível. Uma carga com páginas únicas pode não obter nenhum acerto. Para ajustar o orçamento, consulte as [medições do PDF indexado](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/docs/plano-documento-canvas.md#pdf-indexado-na-p21d4).
 
 ## 9. Integridade, armazenamento e diagnóstico
 
@@ -283,4 +324,4 @@ O pacote ZIP contém `manifest.json`, `index.json`, `sections.json` e uma entrad
 | A leitura funciona, mas o PDF completo falha por tamanho | Use o seletor de páginas e exporte um intervalo menor. |
 | O desenho difere em outra máquina | Confira se as mesmas famílias, pesos e estilos de fonte estão disponíveis. |
 
-[Contrato técnico](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/docs/plano-documento-canvas.md) · [Aplicativo completo](https://github.com/afernandes/Omni.Report/tree/16874455c14b7cbb6d77757c47244a8393bc8ada/samples/Reporting.Samples.CanvasViewer) · [Testes de fidelidade](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/tests/Reporting.CodeFirst.Tests/RepDocFidelityTests.cs) · [ReportViewer](ReportViewer) · [Canvas](Canvas-e-documentos)
+[Contrato técnico](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/docs/plano-documento-canvas.md) · [Aplicativo completo](https://github.com/afernandes/Omni.Report/tree/41899a45fd41809e3d164f2dac2537285134d6c2/samples/Reporting.Samples.CanvasViewer) · [Testes de fidelidade](https://github.com/afernandes/Omni.Report/blob/41899a45fd41809e3d164f2dac2537285134d6c2/tests/Reporting.CodeFirst.Tests/RepDocFidelityTests.cs) · [ReportViewer](ReportViewer) · [Canvas](Canvas-e-documentos)

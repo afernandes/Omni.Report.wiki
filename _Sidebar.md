@@ -52,7 +52,7 @@
 - [Personalizar ícones SVG nos dois templates](Icones-SVG-de-componentes)
 - [Tutorial de criação de componentes de relatório](Criar-componentes-de-relatorio)
 - [ReportViewer](ReportViewer)
-- [REPDOC v3 e CanvasViewer](Documento-repdoc)
+- [REPDOC v4 e CanvasViewer](Documento-repdoc)
 - [PDF incremental e download próprio](PDF-incremental)
 - [Recortes e imagens no PDF](Diagnosticos-de-conteineres-e-imagens-no-PDF)
 - [Localização e idiomas](Localizacao)

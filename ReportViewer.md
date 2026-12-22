@@ -94,7 +94,7 @@ O Viewer gera as miniaturas visíveis sob demanda e as mantém em um cache separ
 | Entrada | Quando usar |
 |---|---|
 | `Report` | Já existe um `RenderedReport` criado pelo Canvas ou carregado de um arquivo |
-| `PreparedReport` | Aceita `IPreparedPageSource`, incluindo um documento gerado pelo paginador ou um [REPDOC v3 aberto por índice](Documento-repdoc). O host mantém a fonte aberta. |
+| `PreparedReport` | Aceita `IPreparedPageSource`, incluindo um documento gerado pelo paginador ou um [REPDOC v4 aberto por índice](Documento-repdoc). O host mantém a fonte aberta. |
 | `Source` | A aplicação precisa obter parâmetros antes de preparar o relatório. Veja [valores iniciais, parâmetros fixos e listas em cascata](Parametros-de-relatorio) |
 
 Na [página do exemplo 22](https://github.com/afernandes/Omni.Report/blob/16874455c14b7cbb6d77757c47244a8393bc8ada/samples/Reporting.Samples.BlazorServer/Components/Pages/DispatchRegisterPage.razor), `_document` está disponível depois da preparação. Para abrir com a largura ajustada ao painel, use o trecho abaixo dentro da condição que verifica se o documento foi carregado.
