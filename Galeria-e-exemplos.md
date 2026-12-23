@@ -24,6 +24,9 @@ Em `/designer`, use **23 · Sales by store** para acompanhar os [assistentes de 
 | [36B · Texto formatado girado](Rotacao-de-texto#texto-formatado) | Seleção, busca e links por trecho |
 | [36C · Imagens e códigos girados](Rotacao-de-imagens-e-codigos) | Logo, Code 128 e QR Code nas quatro orientações |
 | [36D · Etiquetas agrupadas](Agrupamento-e-rotacao-de-conteineres) | Dois níveis de rotação, Code 128, QR Code e reimpressão pelo CanvasViewer |
+| [37 · Logística](Etiquetas-GS1) | SSCC em GS1-128, uma etiqueta por volume |
+| [38 · Rastreabilidade](Etiquetas-GS1) | GTIN, lote, série e datas em GS1 DataMatrix |
+| [39 · Varejo](Etiquetas-GS1) | EAN-13 e [QR Code Digital Link](GS1-Digital-Link) com o mesmo GTIN |
 
 [Rode as amostras](Primeiros-passos) para gerar os arquivos localmente. Na aplicação Blazor, abra `/designer` para editar e `/samples-repx` para ver definições prontas. O caso 22 está na rota `/report/dispatch-register`.
 

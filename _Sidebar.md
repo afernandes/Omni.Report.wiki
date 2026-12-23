@@ -8,6 +8,14 @@
 - [Canvas e documentos](Canvas-e-documentos)
 - [Galeria e exemplos](Galeria-e-exemplos)
 
+**Códigos de barras**
+
+- [Escolher o símbolo](Codigos-de-barras)
+- [Data Matrix ECC200](Data-Matrix)
+- [GS1-128 e GS1 DataMatrix](GS1)
+- [GS1 Digital Link](GS1-Digital-Link)
+- [Etiquetas 37 a 39](Etiquetas-GS1)
+
 **Criar relatórios**
 
 - [Autoria de relatórios](Autoria-de-relatorios)
